@@ -351,7 +351,7 @@ Attribute to Jason Colapietro, founder and CEO, Suede.
 Ten feature placements, newest first, each under the outlet's own headline. The same record is published at [suedeai.ai/press](https://suedeai.ai/press) and [seo.suedeai.ai/press](https://suedeai.ai/seo/press).
 
 - Programming Insider: [In the Age of Infinite Content, Spam Is Instant Death](https://programminginsider.com/in-the-age-of-infinite-content-spam-is-instant-death/) · July 2026
-- Indie Hackers: [In the Age of Infinite Content, Spam Is Instant Death](https://www.indiehackers.com/post/in-the-age-of-infinite-content-spam-is-instant-death-4ca5Qi4vTHZ8aB3muBVK) · July 2026
+- Indie Hackers: [In the Age of Infinite Content, Spam Is Instant Death](https://web.archive.org/web/20261014035619/https://www.indiehackers.com/post/in-the-age-of-infinite-content-spam-is-instant-death-4ca5Qi4vTHZ8aB3muBVK) · July 2026
 - TechBullion: [Suede Labs AI Opens IP Visibility Audit for Brands, Creators, and Founder-Led Companies](https://techbullion.com/suede-labs-ai-opens-ip-visibility-audit-for-brands-creators-and-founder-led-companies/) · July 2026
 - TechBullion: [Suede Labs AI Releases iOS Apps, Codex Skills & Musicians Terminal](https://techbullion.com/jason-colapietros-suede-labs-ai-launches-ios-apps/) · May 2026
 - Altcoin Investor: [How AI, Blockchain, and On-Chain IP Are Changing Creator Ownership](https://altcoininvestor.com/ai-blockchain-on-chain-ip-creator-ownership/) · May 2026
