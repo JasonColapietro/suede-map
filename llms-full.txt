@@ -103,7 +103,7 @@ The nine apps on Jason Colapietro’s Apple developer page, plus FretPulse, whic
 - [Suede Guitar Tuner & Studio](https://apps.apple.com/us/app/suede-guitar-tuner-studio/id6767552764): Guitar tools and practice, built for daily playing.
 - [FretPulse](https://apps.apple.com/us/app/fretpulse-guitar-practice/id6766649729): Auto-generated practice routines and real-time notation.
 - [Suede Studio Muse](https://apps.apple.com/us/app/suede-studio-muse/id6779134962): A creative training companion for musicians, from your phone.
-- [Suede Social](https://apps.apple.com/us/app/suede-social/id6770668793): The iOS app for Suede’s creator community — a separate App Store listing from the suede.social website on the community shelf.
+- [Suede Social](https://apps.apple.com/us/app/suede-social-guitar-forum/id6770668793): Post a Rig Card, trade pedal settings and read gear reviews in the guitar forum on iPhone and iPad.
 - [GuitarHub: Guitar Lessons](https://apps.apple.com/us/app/guitarhub-guitar-lessons/id6806770875): Guided beginner guitar lessons and practice tools, starting from one note.
 - [StoryBeam Kids: Bedtime Books](https://apps.apple.com/us/app/storybeam-kids-bedtime-books/id6785347610): Kids’ podcasts and bedtime storybooks, each one listened to first.
 
@@ -120,6 +120,7 @@ A separate Suede product line for musicians: make music, prepare a finished rele
 
 For guitarists and musicians who want to get better.
 
+- [GuitarHub](https://guitarhub.org): Follow guitar lessons or build a practice routine with drills for bends, arpeggios and rhythm.
 - [Strumly](https://strumly.suedeai.ai): A 24/7 AI guitar coach you chat with — it even scores your chord drills.
 - [Suede Muse](https://muse.suedeai.ai): A creative training companion for musicians — like a personal trainer for your craft.
 - [Suede Play](https://app.suedeai.ai/create): The guided tour of Suede’s musician tools — a good starting point for players.
@@ -141,8 +142,7 @@ Agent payments in digital dollars, public token code, agent identity contracts, 
 
 The guitar-world publications and communities Suede runs.
 
-- [Suede Social (the website)](https://suede.social): The creator community and gear magazine in one — takes, rig roasts, profiles. Curated by people, not ranked by an algorithm. Also answers at social.suedeai.ai: one website, two addresses. suede.social is the main one.
-- [guitarhub.org — forwards to Suede Social](https://guitarhub.org): Not a separate product: this address forwards to the Suede Social website above.
+- [Suede Social (the website)](https://suede.social): A guitar gear forum where players share pedalboards, compare settings and read reviews checked against owner reports. The older social.suedeai.ai address redirects to suede.social.
 - [Suede DNA](https://dna.suedeai.ai): An archive of 400+ famous guitarists’ rigs and signal chains.
 - [GuitarChords.info](https://guitarchords.info): Free tools: chord library, scales, tuner, metronome.
 - [Guitar.solutions](https://guitar.solutions): Engineering-grade reference for guitar signal chains, pickup to speaker.
@@ -211,6 +211,8 @@ These are **different spellings of the same names** listed in the public domain 
 - Release a song to streaming services: [distro.suedeai.ai](https://distro.suedeai.ai)
 - Make music with AI and keep the master: [studio.suedeai.ai](https://studio.suedeai.ai)
 - Try the Artist Coordination demo with fictional records: [ip.suedeai.ai](https://ip.suedeai.ai/)
+- Find a guitar lesson or practice drill: [guitarhub.org](https://guitarhub.org)
+- Share my pedalboard in the guitar forum: [suede.social](https://suede.social)
 - Get better at guitar: [strumly.suedeai.ai](https://strumly.suedeai.ai)
 - Nerd out about famous guitarists’ gear: [dna.suedeai.ai](https://dna.suedeai.ai)
 - Find Jason’s guitar books, guides, and tools in one place: [guitar.services](https://guitar.services)
@@ -247,7 +249,7 @@ api.suedeai.xyz is canonical. The address api.suedeai.ai answers identically but
 
 ### Are suede.social and social.suedeai.ai different sites?
 
-No. They are two addresses for one website, and suede.social is the main address. There is also a separate Suede Social app in the iOS App Store. Two doors, one place.
+Suede Social’s guitar forum is at suede.social. The older social.suedeai.ai address redirects there. The app is available for iOS on the [App Store](https://apps.apple.com/us/app/suede-social-guitar-forum/id6770668793) and for Android on [Google Play](https://play.google.com/store/apps/details?id=ai.suede.social).
 
 ### What does a green dot next to an address mean?
 

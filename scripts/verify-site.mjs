@@ -45,7 +45,7 @@ expectIncludes(
   "<title>Suede Universe Map | How Every Suede Surface Connects</title>",
   "target search title",
 );
-expectIncludes("index.html", '"dateModified": "2026-10-19"', "current schema modification date");
+expectIncludes("index.html", '"dateModified": "2026-12-01"', "current schema modification date");
 expectIncludes(
   "index.html",
   'jasoncolapietro.xyz</td><td class="quiet mono">→ <a href="https://suedeai.ai/seo/field-notes"',
@@ -130,8 +130,8 @@ expectIncludes("press/index.html", "entity filing checked July 15, 2026", "sourc
 expectIncludes("deck/index.html", "entity language checked July 15, 2026", "source-specific verification date");
 
 const sitemap = read("sitemap.xml");
-if (!/<loc>https:\/\/map\.suedeai\.ai\/<\/loc>[\s\S]*?<lastmod>2026-10-19<\/lastmod>/.test(sitemap)) {
-  fail("sitemap.xml: root is missing the 2026-10-19 lastmod");
+if (!/<loc>https:\/\/map\.suedeai\.ai\/<\/loc>[\s\S]*?<lastmod>2026-12-01<\/lastmod>/.test(sitemap)) {
+  fail("sitemap.xml: root is missing the 2026-12-01 lastmod");
 }
 
 // The full-text feed is generated from index.html and press/index.html, so a
