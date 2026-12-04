@@ -33,9 +33,10 @@ test("accomplishments.json is the byte-identical canonical copy", async () => {
   // 2026-10-26: clarify the Amazon book formats; preserve the other records.
   // 2026-11-15: add the Clutch Top 30 Florida / Top 50 US AI consultants ranking.
   // 2026-11-21: name the company Suede; third-party headlines stay verbatim.
+  // 2026-12-04: link Suede Agent Studio at suedeai.app, its canonical host.
   assert.equal(
     createHash("sha1").update(bytes).digest("hex"),
-    "4d2f42fc9532e59789ad8c43cdbbbee6cad8d56a",
+    "841405db63620b0e5a70ce7dcbc74acfae6761cf",
   );
 });
 

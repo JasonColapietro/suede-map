@@ -37,7 +37,7 @@ The graph is a wayfinding and operating map, not a cap table or title record. Do
 
 ## Known traps (facts the map itself asserts — don't contradict them)
 
-- **Agentix ≠ Agent Studio:** `agents.suedeai.ai` = build agents; `agentix.suedeai.ai` = earnings tracker. The map exists partly to keep these straight.
+- **Agentix ≠ Agent Studio:** `suedeai.app` (Suede Agent Studio; formerly agents.suedeai.ai) = build agents; `agentix.suedeai.ai` = earnings tracker. The map exists partly to keep these straight.
 - **`api.suedeai.xyz` is the canonical API host**; `api.suedeai.ai` answers identically but is not canonical, and deliberately **no 301** exists (redirecting a live pay-per-call gateway breaks agent clients). Fixed/verified July 4 — see `#thin`.
 - **`suede.social` and `social.suedeai.ai` are one website** (plus a separate iOS app, id6770668793). Two addresses, one place. Link the canonical host, `https://suede.social`; mention social.suedeai.ai only as text.
 - **`hub2.suedeai.ai` 308s to `hub.suedeai.ai`** — one hub only.
