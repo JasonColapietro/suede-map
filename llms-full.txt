@@ -191,6 +191,7 @@ These are **different spellings of the same names** listed in the public domain 
 
 - Understand what Suede is in two minutes: [suedeai.ai](https://suedeai.ai)
 - Build AI agents for the work my business repeats: [suedeai.app](https://suedeai.app)
+- Find a graded Claude Code or agent skill for the job: [suedeai.directory](https://suedeai.directory/)
 - Offer my agency’s clients an AI agent platform under my own brand: [suedeai.ai/white-label](https://suedeai.ai/white-label)
 - Have Suede build and run AI agents for my business: [suedeai.ai/managed-ai-agents](https://suedeai.ai/managed-ai-agents)
 - Hand off the day-to-day running of my AI operations: [suedeai.ai/ai-operations](https://suedeai.ai/ai-operations)

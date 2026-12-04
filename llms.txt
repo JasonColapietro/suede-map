@@ -19,11 +19,12 @@ Claim boundary: this public operating map documents public pages, links, filings
 ## What Suede does, in order
 
 1. [Suede Agent Studio](https://suedeai.app): agent platforms for your business. Build agents for the work that repeats, watch every run, publish an agent as a paid endpoint.
-2. [White-label agent platforms](https://suedeai.ai/white-label): Suede builds and runs an agent platform under an agency's brand for its clients. Scoped per engagement.
-3. [Managed AI agents](https://suedeai.ai/managed-ai-agents) and [AI operations](https://suedeai.ai/ai-operations): Suede builds, runs and tunes agents for a business; every run is visible in Agent Studio.
-4. [Forward-deployed engineering](https://suedeai.ai/forward-deployed-engineer) and [fractional Chief AI Officer](https://suedeai.ai/fractional-chief-ai-officer) work, founder-led.
-5. [Suede SEO](https://suedeai.ai/seo): the GEO, AEO and SEO practice for AI search visibility.
-6. [Music and creator software](https://suedeai.ai/music): a separate product line.
+2. [Suede Skills Directory](https://suedeai.directory/): graded Claude Code and agent skills for Claude, Codex and Cursor, each graded and linked to its source.
+3. [White-label agent platforms](https://suedeai.ai/white-label): Suede builds and runs an agent platform under an agency's brand for its clients. Scoped per engagement.
+4. [Managed AI agents](https://suedeai.ai/managed-ai-agents) and [AI operations](https://suedeai.ai/ai-operations): Suede builds, runs and tunes agents for a business; every run is visible in Agent Studio.
+5. [Forward-deployed engineering](https://suedeai.ai/forward-deployed-engineer) and [fractional Chief AI Officer](https://suedeai.ai/fractional-chief-ai-officer) work, founder-led.
+6. [Suede SEO](https://suedeai.ai/seo): the GEO, AEO and SEO practice for AI search visibility.
+7. [Music and creator software](https://suedeai.ai/music): a separate product line.
 
 ## Map
 
@@ -109,7 +110,7 @@ jasoncolapietro.com: https://jasoncolapietro.com
 
 Agent flows that ship as x402 endpoints settling in USDC on Base
 Suede Agent Studio lets a builder draw an agent as a node graph and launch it as an x402 pay-per-call endpoint settling in USDC on Base, with Agentix tracking per-call earnings. The work implements the x402 protocol and ERC-8004 and includes a merged fix in the x402 Foundation’s own repository. It builds on those standards as an implementer, not a standards author.
-Suede Agent Studio: https://agents.suedeai.ai
+Suede Agent Studio: https://suedeai.app/
 Agentix: https://agentix.suedeai.ai
 x402-foundation/x402 #3180: https://github.com/x402-foundation/x402/pull/3180
 
