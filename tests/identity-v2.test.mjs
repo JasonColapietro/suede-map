@@ -46,7 +46,7 @@ test("the canonical one-liner and official-domains line are published verbatim",
 // like duplicates of the flagship (2026-11-03 audit).
 const PAGE_DESCRIPTIONS = {
   "index.html":
-    "Every Suede product, site and app on one page, with the link each one owns and how they connect. Verified September 2026.",
+    "Every Suede site, product and app in plain English: Suede Agent Studio, Suede SEO, managed AI agents, 9 iOS apps, and the link to click for each one.",
   "press/index.html":
     "Press kit for Suede: boilerplate, fact sheet, founder bio, approved quotes, story angles, brand assets and b-roll, with the record behind each claim.",
 };
@@ -62,7 +62,7 @@ test("each map page carries its own description, never the flagship's company li
   }
   const descriptions = Object.values(PAGE_DESCRIPTIONS);
   assert.equal(new Set(descriptions).size, descriptions.length, "page descriptions are unique");
-  assert.match(await read("index.html"), /<title>Suede Universe Map \|/);
+  assert.match(await read("index.html"), /<title>Suede Universe Map: /);
 });
 
 test("banned claims stay off every served file", async () => {
@@ -148,7 +148,7 @@ test("the router puts business and agent rows first", async () => {
   assert.ok(at("https://suedeai.ai/white-label") >= 0, "white-label row");
   assert.ok(at("https://suedeai.ai/managed-ai-agents") >= 0, "managed agents row");
   for (const music of ["https://distro.suedeai.ai", "https://studio.suedeai.ai", "https://strumly.suedeai.ai"]) {
-    for (const business of ["https://agents.suedeai.ai", "https://suedeai.ai/white-label", "https://suedeai.ai/managed-ai-agents"]) {
+    for (const business of ["https://suedeai.app", "https://suedeai.ai/white-label", "https://suedeai.ai/managed-ai-agents"]) {
       assert.ok(at(business) < at(music), `${business} before ${music}`);
     }
   }

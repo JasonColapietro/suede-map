@@ -1,6 +1,6 @@
 # Suede Universe Map: full text
 
-> Every Suede product, site and app on one page, with the link each one owns and how they connect. Verified September 2026.
+> Every Suede site, product and app in plain English: Suede Agent Studio, Suede SEO, managed AI agents, 9 iOS apps, and the link to click for each one.
 
 Source: https://map.suedeai.ai/
 Suede is an agentic platform company founded in 2024 by engineer Jason Colapietro in West Palm Beach, Florida. It builds and runs AI agent platforms that businesses use to manage their work, and white-labels them for agencies and their clients.
@@ -14,11 +14,9 @@ Suede’s official sites are suedeai.ai, suedeai.org and their subdomains. It wa
 
 Claim boundary: this public operating map documents public pages, links, filings, and stated roles. It does not establish legal title, parent/subsidiary relationships, or ownership percentages.
 
-## The whole Suede universe, on one page
+## Every Suede site, product and app, on one page
 
-Jason Colapietro builds and operates **more than 30 websites and 9 iOS apps** across a connected public ecosystem. Read this operating map top to bottom to see the people, entities, brand, and shipped surfaces that publicly connect. **Every address is clickable.**
-
-**Claim boundary:** this public operating map documents public pages, links, and stated roles. It does not establish legal title, parent/subsidiary relationships, or ownership percentages.
+The Suede Universe Map lists every Suede site, product and app in plain English: Suede Agent Studio, Suede SEO, managed AI agents, **more than 30 websites and 9 iOS apps**, built and run by founder Jason Colapietro. Each card says what the place does and links straight to it. **Every address is clickable.**
 
 ## Level 1 · The person: Jason Colapietro — engineer, author, and founder of Suede
 
@@ -54,7 +52,7 @@ Jason Colapietro founded it and leads it: his engineering record, books and apps
 - [Research & investors](https://suedeai.org): **Use it when:** you want the research and the investor material. suedeai.org is Suede’s research and investor site.
 - [The directory](https://hub.suedeai.ai): **Use it when:** you want to browse everything Suede has shipped in one interactive map — every site, app, and endpoint.
 
-## Level 4 · The tools — what you can actually use: Eight shelves of things Suede has shipped
+## Level 4 · The tools — what you can actually use: Eight shelves of Suede products, apps and tools
 
 Grouped by what you’d want to do, not by how they’re built. The business tools come first. Music and creator software is a separate Suede product line, further down.
 
@@ -62,7 +60,7 @@ Grouped by what you’d want to do, not by how they’re built. The business too
 
 Suede’s main line of work: agent platforms for your business, white-labelled agent platforms for agencies and their clients, and agents Suede builds and runs for you. **Build in Agent Studio. Track earnings in Agentix. Two different tools.**
 
-- [Suede Agent Studio — where you build](https://suedeai.app): Build agents for the work that repeats, watch every run, and publish an agent as a paid endpoint. No code needed. Start here.
+- [Suede Agent Studio: where you build](https://suedeai.app): Agency software with AI agents: client prospecting, a free SEO audit tool, proposals, a CRM, an AI receptionist and weekly client reports. Build agents for the work that repeats and watch every run. No code needed.
 - [White-label agent platforms](https://suedeai.ai/white-label): For agencies: Suede builds and runs an agent platform under your brand, for your clients. Scoped per engagement.
 - [Managed AI agents](https://suedeai.ai/managed-ai-agents): Suede builds, runs and tunes AI agents for your business. Every run is visible in Agent Studio.
 - [AI operations](https://suedeai.ai/ai-operations): The ongoing side of managed agents: Suede keeps your agents and automated workflows running and tuned, with every run visible in Agent Studio.
@@ -98,8 +96,8 @@ The nine apps on Jason Colapietro’s Apple developer page, plus FretPulse, whic
 
 - [Suede Agent Studio](https://apps.apple.com/us/app/suede-agent-studio/id6778880737): Build and launch AI agents, right from your phone.
 - [Agentix](https://apps.apple.com/us/app/agentix-ai-agent-tracker/id6778286160): Watch the agents you launched earn, call by call.
-- [Suede Voice: Vocal Range Test](https://apps.apple.com/us/app/suede-studio-voice/id6767763231): Vocal range, resonance, and pitch analysis with training.
-- [AI Music & Video Generator](https://apps.apple.com/us/app/suede-ai-music-generator/id6765461286): Generate original AI music, right from your phone.
+- [Suede Voice: Singing Coach](https://apps.apple.com/us/app/suede-voice-singing-coach/id6767763231): A singing coach on iPhone: vocal range, resonance and pitch analysis with guided training.
+- [Suede AI Generator](https://apps.apple.com/us/app/suede-ai-generator/id6765461286): Generate original AI music, right from your phone.
 - [Suede Guitar Tuner & Studio](https://apps.apple.com/us/app/suede-guitar-tuner-studio/id6767552764): Guitar tools and practice, built for daily playing.
 - [FretPulse](https://apps.apple.com/us/app/fretpulse-guitar-practice/id6766649729): Auto-generated practice routines and real-time notation.
 - [Suede Studio Muse](https://apps.apple.com/us/app/suede-studio-muse/id6779134962): A creative training companion for musicians, from your phone.
@@ -177,7 +175,7 @@ These are **different spellings of the same names** listed in the public domain 
 - colapietro.vip: Private — asks for a PIN, not a public page
 - colapietrolabs.com: → [suedeai.org/research](https://suedeai.org/research/)
 - [jasoncolapietro.vip](https://jasoncolapietro.vip): One-page site: press, speaking, and media
-- jasoncolapietro.xyz: → [seo.suedeai.ai/field-notes](https://suedeai.ai/seo/field-notes)
+- jasoncolapietro.xyz: → [suedeai.agency/field-notes](https://suedeai.agency/field-notes)
 - jasonsuedeai.com: → [hub.suedeai.ai](https://hub.suedeai.ai/)
 - johnnysuedeai.com: → [perform.suedeai.ai/learn](https://perform.suedeai.ai/learn)
 - jasonsuedelabs.com: → [jasoncolapietro.com/how-i-ship](https://jasoncolapietro.com/how-i-ship/)
@@ -189,10 +187,10 @@ These are **different spellings of the same names** listed in the public domain 
 - [audit.suedeai.ai](https://suedeai.agency/): → scan.suedeai.ai
 - flagship.suedeai.ai: → [suedeai.ai](https://suedeai.ai/)
 
-## “I just want to…” — which link to click
+## “I just want to…”: which Suede site to click
 
 - Understand what Suede is in two minutes: [suedeai.ai](https://suedeai.ai)
-- Build AI agents for the work my business repeats: [agents.suedeai.ai](https://suedeai.app)
+- Build AI agents for the work my business repeats: [suedeai.app](https://suedeai.app)
 - Offer my agency’s clients an AI agent platform under my own brand: [suedeai.ai/white-label](https://suedeai.ai/white-label)
 - Have Suede build and run AI agents for my business: [suedeai.ai/managed-ai-agents](https://suedeai.ai/managed-ai-agents)
 - Hand off the day-to-day running of my AI operations: [suedeai.ai/ai-operations](https://suedeai.ai/ai-operations)
@@ -229,11 +227,19 @@ These are **different spellings of the same names** listed in the public domain 
 - Learn how to run AI coding agents in production: [claude.suedeai.ai](https://claude.suedeai.ai)
 - See the public company and domain directory: [jcinvestmentgroup.ventures](https://jcinvestmentgroup.ventures)
 
-## Questions this map exists to answer
+## Suede sites and products, answered
 
 ### What is Suede?
 
 Suede is an agentic platform company founded in 2024 by engineer Jason Colapietro in West Palm Beach, Florida. It builds and runs AI agent platforms that businesses use to manage their work, and white-labels them for agencies and their clients.
+
+### Which site is Suede’s main site?
+
+suedeai.ai is the company: managed AI agents, white-label agent platforms, AI operations, a forward-deployed engineer and pricing. Suede Agent Studio, the agency software, is at suedeai.app, and Suede SEO, the full-stack GEO practice, is at suedeai.agency.
+
+### Which Suede apps are on the App Store?
+
+Nine iOS apps under Jason Colapietro’s developer account: Suede Agent Studio, Agentix, Suede Voice: Singing Coach, Suede AI Generator, Suede Guitar Tuner & Studio, Suede Studio Muse, Suede Social: Guitar Forum, GuitarHub: Guitar Lessons and StoryBeam Kids: Bedtime Books.
 
 ### What is the Suede Universe Map?
 
@@ -241,7 +247,7 @@ A plain-English wayfinding page for everything Suede and JC Investment Group run
 
 ### Is Agentix the same as Suede Agent Studio?
 
-No, and it is the most common mix-up. agents.suedeai.ai is Suede Agent Studio, where you build agents. agentix.suedeai.ai is the earnings tracker that shows what those agents have made. Different addresses, different jobs.
+No, and it is the most common mix-up. suedeai.app is Suede Agent Studio, where you build agents. agentix.suedeai.ai is the earnings tracker that shows what those agents have made. Different addresses, different jobs.
 
 ### Which address is the canonical Suede API?
 
@@ -350,7 +356,7 @@ Attribute to Jason Colapietro, founder and CEO, Suede.
 
 ### Selected coverage & presence
 
-Ten feature placements, newest first, each under the outlet's own headline. The same record is published at [suedeai.ai/press](https://suedeai.ai/press) and [seo.suedeai.ai/press](https://suedeai.ai/seo/press).
+Ten feature placements, newest first, each under the outlet's own headline. The same record is published at [suedeai.ai/press](https://suedeai.ai/press) and [suedeai.agency/company/press](https://suedeai.agency/company/press).
 
 - Programming Insider: [In the Age of Infinite Content, Spam Is Instant Death](https://programminginsider.com/in-the-age-of-infinite-content-spam-is-instant-death/) · July 2026
 - Indie Hackers: In the Age of Infinite Content, Spam Is Instant Death · July 2026
