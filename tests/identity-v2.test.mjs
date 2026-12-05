@@ -132,7 +132,7 @@ test("the first shelf is the agentic business stack, and music comes later", asy
     "https://suedeai.agency/",
     "https://agentix.suedeai.ai",
     "https://signal.suedeai.ai",
-    "https://api.suedeai.xyz",
+    "https://api.suedeai.ai",
   ]) {
     assert.ok(first.includes(`href="${href}"`), `first shelf: ${href}`);
   }

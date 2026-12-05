@@ -71,7 +71,7 @@ Suede’s main line of work: agent platforms for your business, white-labelled a
 - [Suede Audit](https://optimize.suedeai.ai/): A free check of how ready your public website is for search and AI discovery. You get a score and a prioritized list of repairs.
 - [Contractor websites](https://design.suedelabsai.com/): Custom 5-page websites for contractors: $0 upfront, then $49 a month for managed hosting and support. You own your code and your domain.
 - [Press release](https://press.suedeai.ai/): The press release on The Manifest’s Florida AI deployment list as of Oct. 31, 2026, with bios, a logo, a headshot and a press contact.
-- [Suede API](https://api.suedeai.xyz): The machine-to-machine doorway. For developers; everyone else can skip it. Also answers at api.suedeai.ai — one service, two addresses, same deployment.
+- [Suede API](https://api.suedeai.ai): The machine-to-machine doorway. For developers; everyone else can skip it.
 
 ### Suede Agent Studio products, one site for each job
 
@@ -275,7 +275,7 @@ No, and it is the most common mix-up. suedeai.app is Suede Agent Studio, where y
 
 ### Which address is the canonical Suede API?
 
-api.suedeai.xyz is canonical. The address api.suedeai.ai answers identically but is not canonical, and there is deliberately no redirect between the two, because redirecting a live pay-per-call gateway would break agent clients mid-payment.
+api.suedeai.ai is the Suede API. It serves the same deployment that answered at api.suedeai.xyz, and agent clients point there now that the.xyz domain is retired.
 
 ### Are suede.social and social.suedeai.ai different sites?
 
