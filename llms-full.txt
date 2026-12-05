@@ -90,16 +90,15 @@ Five books on Amazon in hardcover, paperback, and Kindle, led by his two enginee
 - [The code](https://github.com/Suede-AI): Suede’s public source code and docs. Includes brand assets, developer docs, 21 free creator skills, and the SUEDE token repo.
 - [Social accounts](https://x.com/AISUEDE): Company account and Jason’s personal account on X — also listed on the Follow Everywhere shelf below.
 
-### On your phone — 9 iOS apps, plus FretPulse
+### On your phone — 9 iOS apps
 
-The nine apps on Jason Colapietro’s Apple developer page, plus FretPulse, which is published under its own developer account. All linked straight to their real App Store pages and checked against Apple’s own catalog: most on July 3, 2026, and StoryBeam Kids and GuitarHub on September 19, 2026.
+The nine apps on Jason Colapietro’s Apple developer page. All linked straight to their real App Store pages and checked against Apple’s own catalog: most on July 3, 2026, and StoryBeam Kids and GuitarHub on September 19, 2026.
 
 - [Suede Agent Studio](https://apps.apple.com/us/app/suede-agent-studio/id6778880737): Build and launch AI agents, right from your phone.
 - [Agentix](https://apps.apple.com/us/app/agentix-ai-agent-tracker/id6778286160): Watch the agents you launched earn, call by call.
 - [Suede Voice: Singing Coach](https://apps.apple.com/us/app/suede-voice-singing-coach/id6767763231): A singing coach on iPhone: vocal range, resonance and pitch analysis with guided training.
 - [Suede AI Generator](https://apps.apple.com/us/app/suede-ai-generator/id6765461286): Generate original AI music, right from your phone.
 - [Suede Guitar Tuner & Studio](https://apps.apple.com/us/app/suede-guitar-tuner-studio/id6767552764): Guitar tools and practice, built for daily playing.
-- [FretPulse](https://apps.apple.com/us/app/fretpulse-guitar-practice/id6766649729): Auto-generated practice routines and real-time notation.
 - [Suede Studio Muse](https://apps.apple.com/us/app/suede-studio-muse/id6779134962): A creative training companion for musicians, from your phone.
 - [Suede Social](https://apps.apple.com/us/app/suede-social-guitar-forum/id6770668793): Post a Rig Card, trade pedal settings and read gear reviews in the guitar forum on iPhone and iPad.
 - [GuitarHub: Guitar Lessons](https://apps.apple.com/us/app/guitarhub-guitar-lessons/id6806770875): Guided beginner guitar lessons and practice tools, starting from one note.
@@ -122,7 +121,7 @@ For guitarists and musicians who want to get better.
 - [Strumly](https://strumly.suedeai.ai): A 24/7 AI guitar coach you chat with — it even scores your chord drills.
 - [Suede Muse](https://muse.suedeai.ai): A creative training companion for musicians — like a personal trainer for your craft.
 - [Suede Play](https://app.suedeai.ai/create): The guided tour of Suede’s musician tools — a good starting point for players.
-- [FretPulse](https://fretpulse.suedeai.ai): Guitar care companion — tuner, timing trainer, rig analyzer, gear oracle.
+- [Suede Guitar Tuner & Studio](https://fretpulse.suedeai.ai): Guitar care companion — tuner, timing trainer, rig analyzer, gear oracle.
 
 ### Agent commerce, tokens & on-chain infrastructure
 
