@@ -52,7 +52,7 @@ Jason Colapietro founded it and leads it: his engineering record, books and apps
 - [Research & investors](https://suedeai.org): **Use it when:** you want the research and the investor material. suedeai.org is Suede’s research and investor site.
 - [The directory](https://hub.suedeai.ai): **Use it when:** you want to browse everything Suede has shipped in one interactive map — every site, app, and endpoint.
 
-## Level 4 · The tools — what you can actually use: Eight shelves of Suede products, apps and tools
+## Level 4 · The tools — what you can actually use: Nine shelves of Suede products, apps and tools
 
 Grouped by what you’d want to do, not by how they’re built. The business tools come first. Music and creator software is a separate Suede product line, further down.
 
@@ -72,6 +72,30 @@ Suede’s main line of work: agent platforms for your business, white-labelled a
 - [Contractor websites](https://design.suedelabsai.com/): Custom 5-page websites for contractors: $0 upfront, then $49 a month for managed hosting and support. You own your code and your domain.
 - [Press release](https://press.suedeai.ai/): The press release on The Manifest’s Florida AI deployment list as of Oct. 31, 2026, with bios, a logo, a headshot and a press contact.
 - [Suede API](https://api.suedeai.xyz): The machine-to-machine doorway. For developers; everyone else can skip it. Also answers at api.suedeai.ai — one service, two addresses, same deployment.
+
+### Suede Agent Studio products, one site for each job
+
+Nineteen products, each on its own site and each running inside [Suede Agent Studio](https://suedeai.app), in four groups: [Find customers](https://suedeai.app/features#product-sites-find) · [Answer and book](https://suedeai.app/features#product-sites-answer) · [Sell and get paid](https://suedeai.app/features#product-sites-sell) · [Market and grow](https://suedeai.app/features#product-sites-grow).
+
+- [Lead finder](https://prospects.suedeai.app/): Find local businesses by trade and city, audit each site and pitch the fix.
+- [Google reviews](https://reviews.suedeai.app/): Ask every customer for a review and reply to each one in your tone.
+- [AI search visibility](https://geo.suedeai.app/): Get cited by AI assistants and let agents quote, book or buy.
+- [Website AI agent](https://website-agent.suedeai.app/): Turn your site into an agent that answers visitors and qualifies leads.
+- [Funnels and lead forms](https://marketing.suedeai.app/): Publish one offer, capture the brief and see which source pays.
+- [AI receptionist](https://receptionist.suedeai.app/): Answer every call, book the job and text back the calls you miss.
+- [Unified inbox](https://inbox.suedeai.app/): Texts, email, chat and social in one inbox, answered in seconds.
+- [Online booking](https://booking.suedeai.app/): Booking pages with reminders that fill the calendar and cut no-shows.
+- [Follow-up automation](https://automations.suedeai.app/): Text every new lead in seconds and follow up until they reply.
+- [Agency CRM](https://crm.suedeai.app/): Every lead's source, evidence and next step on one record.
+- [Proposals and e-signatures](https://proposals.suedeai.app/): Send the proposal, get it signed and invoice it the same minute.
+- [Invoicing and text-to-pay](https://payments.suedeai.app/): Estimates, invoices and pay links customers pay from their phone.
+- [Online courses](https://courses.suedeai.app/): Sell what you know in a member portal with your name on it.
+- [Email and SMS campaigns](https://email.suedeai.app/): Campaigns to your CRM lists that bring customers back.
+- [Video clipping](https://social.suedeai.app/): Turn one recording into a week of short clips with hooks.
+- [Website builder](https://sites.suedeai.app/): A site whose forms, bookings and orders land in your CRM.
+- [Marketing attribution](https://reports.suedeai.app/): See which marketing pays, down to the dollar.
+- [AI workflow builder](https://workflows.suedeai.app/): Wire AI steps and branches into a job your team reruns.
+- [AI companies](https://companies.suedeai.app/): An AI company that works toward your goal every night.
 
 ### Jason’s books, posts & code
 
