@@ -180,3 +180,12 @@ test("Level 1 leads with the founder's linked engineering record, books and apps
   assert.ok(level3.includes(COMPANY_ONE_LINER), "Level 3 carries the one-liner");
   assert.doesNotMatch(level3, /prove they made something/);
 });
+
+test("the map and its feeds list the Suede tuner, not another publisher's app", async () => {
+  for (const file of SERVED) {
+    assert.doesNotMatch(await read(file), /6766649729|FretPulse LLC|plus FretPulse/i, file);
+  }
+  const map = await read("index.html");
+  assert.match(map, /id6767552764/);
+  assert.match(map, /href="https:\/\/fretpulse\.suedeai\.ai"[^>]*>\s*<div class="toprow"><span class="name">Suede Guitar Tuner &amp; Studio<\/span>/);
+});
