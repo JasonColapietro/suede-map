@@ -149,7 +149,7 @@
       "category": "Products",
       "date": "Listings verified December 9, 2026",
       "title": "12 iOS apps, 8 Android apps and 2 Chrome extensions",
-      "body": "Jason has shipped 12 iOS apps under his own Apple developer account, plus 8 Android apps on Google Play and 2 Chrome extensions. These are platform listings; the Android editions overlap the iOS products. Suede AI Visibility and Suede Sing are the two Chrome Web Store extensions.",
+      "body": "Jason has shipped 22 live store listings, every one a Suede app: 12 iOS apps under his own Apple developer account, 8 Android apps on Google Play and 2 Chrome extensions. These are platform listings; the Android editions overlap the iOS products. The two Chrome Web Store extensions are Suede AI Visibility — SEO & AEO Audit (“Audit SEO, AEO, JSON-LD, creator rights, provenance and social metadata. Export a private Page Passport.”) and Suede Sing: Vocal Coach, Pitch Trainer & Vocal Range Test (“Free vocal coach in your browser: live pitch tuner, vocal range test, warmups, ear training, and a sing-along meter on YouTube.”).",
       "links": [
         {
           "label": "Apple developer page: 12 iOS apps",
@@ -387,7 +387,7 @@
       "category": "Records",
       "date": "Confirmed August 6, 2026",
       "title": "Wikidata and Crunchbase entries, plus an Apple-hosted developer page",
-      "body": "Third-party records describe Jason independently of anything Suede publishes: a Wikidata item, a Crunchbase founder profile, and Apple’s developer page listing nine shipped apps under his name. One person carries two public names, Jason Colapietro and Johnny Suede, and every surface states the linkage rather than letting them drift into separate records.",
+      "body": "Third-party records describe Jason independently of anything Suede publishes: a Wikidata item, a Crunchbase founder profile, and Apple’s developer page listing twelve shipped apps under his name. One person carries two public names, Jason Colapietro and Johnny Suede, and every surface states the linkage rather than letting them drift into separate records.",
       "links": [
         {
           "label": "Wikidata Q140235755",
@@ -514,8 +514,23 @@
           "url": "https://programminginsider.com/in-the-age-of-infinite-content-spam-is-instant-death/"
         },
         {
+          "label": "Indie Hackers: In the Age of Infinite Content, Spam Is Instant Death",
+          "image": "https://map.suedeai.ai/media/indie-hackers-2026-07-03.webp",
+          "alt": "Indie Hackers article as published: In the Age of Infinite Content, Spam Is Instant Death, by Jason Colapietro, July 3, 2026",
+          "width": 1280,
+          "height": 800
+        },
+        {
           "label": "TechBullion: Suede Labs AI Releases iOS Apps, Codex Skills & Musicians Terminal",
           "url": "https://techbullion.com/jason-colapietros-suede-labs-ai-launches-ios-apps/"
+        },
+        {
+          "label": "Altcoin Investor: How AI, Blockchain, and On-Chain IP Are Changing Creator Ownership",
+          "url": "https://altcoininvestor.com/ai-blockchain-on-chain-ip-creator-ownership/"
+        },
+        {
+          "label": "TechBullion: Suede Labs Launches A Comprehensive On-Chain IP Authentication System",
+          "url": "https://techbullion.com/suede-labs-launches-a-comprehensive-on-chain-ip-authentication-system/"
         }
       ]
     },
