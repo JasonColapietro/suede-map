@@ -304,7 +304,6 @@ Suede is an agentic platform company founded in 2024 by engineer Jason Colapietr
 
 ### Fact sheet
 
-- TechBullion: [Suede Opens Its Widely Anticipated SEO and AI Cohort](https://techbullion.com/suede-opens-its-widely-anticipated-seo-and-ai-cohort/) · September 2026
 - Operating brand: Suede (formerly known as Suede AI and Suede Labs)
 - Public-record entity: JC Investment Group LLC — active Florida LLC, filed June 3, 2019; Florida document L19000146068. The filing confirms the entity and listed manager, not title to every mapped property.
 - Founded: 2024, West Palm Beach, Florida, by engineer Jason Colapietro
@@ -381,8 +380,12 @@ Attribute to Jason Colapietro, founder and CEO, Suede.
 
 ### Selected coverage & presence
 
-Ten feature placements, newest first, each under the outlet's own headline. The same record is published at [suedeai.ai/press](https://suedeai.ai/press) and [suedeai.agency/company/press](https://suedeai.agency/company/press).
+Thirteen feature placements, newest first, each under the outlet's own headline. The same record is published at [suedeai.ai/press](https://suedeai.ai/press) and [suedeai.agency/company/press](https://suedeai.agency/company/press).
 
+- MSN: [Suede AI opens SEO cohort with optional AI integration and live agent workflows](https://www.msn.com/en-xl/news/other/suede-ai-opens-seo-cohort-with-optional-ai-integration-and-live-agent-workflows/ar-AA2cBTep) · September 2026
+- Markets Insider: [Markets Insider (FinanceWire press release): “Award-Winning Developer Jason Colapietro Opens Suede Labs AI’s Long-Awaited SEO Cohort”](https://markets.businessinsider.com/news/currencies/award-winning-developer-jason-colapietro-opens-suede-labs-ai-s-long-awaited-seo-cohort-1036549662) · September 2026
+- TechBullion: [Suede Opens Its Widely Anticipated SEO and AI Cohort](https://techbullion.com/suede-opens-its-widely-anticipated-seo-and-ai-cohort/) · September 2026
+- Gigawatt Group: [Suede AI vs. Profound for Trade Associations](https://gigawattgroup.com/generative-engine-optimization/suede-ai-vs-profound-trade-associations/) · September 2026
 - Programming Insider: [In the Age of Infinite Content, Spam Is Instant Death](https://programminginsider.com/in-the-age-of-infinite-content-spam-is-instant-death/) · July 2026
 - Indie Hackers: In the Age of Infinite Content, Spam Is Instant Death · July 2026
 - TechBullion: [Suede Labs AI Opens IP Visibility Audit for Brands, Creators, and Founder-Led Companies](https://techbullion.com/suede-labs-ai-opens-ip-visibility-audit-for-brands-creators-and-founder-led-companies/) · July 2026
@@ -390,7 +393,7 @@ Ten feature placements, newest first, each under the outlet's own headline. The 
 - Altcoin Investor: [How AI, Blockchain, and On-Chain IP Are Changing Creator Ownership](https://altcoininvestor.com/ai-blockchain-on-chain-ip-creator-ownership/) · May 2026
 - TechBullion: [Suede Labs Advances in the Avalanche Build Games With Massive Infrastructure Play](https://techbullion.com/suede-labs-advances-in-the-avalanche-build-games-with-massive-infrastructure-play/) · February 2026
 - TechBullion: [Best Suno Alternatives in 2026: Suede Labs and Top Competitors](https://techbullion.com/best-suno-alternatives-in-2026-suede-labs-and-top-competitors/) · February 2026
-- TechBullion: [Suede Labs Brings AI-Powered Creative Tools to Students](https://techbullion.com/suede-labs-brings-ai-powered-creative-tools-to-students-the-quiet-revolution-in-africas-classrooms/) · January 2026
+- TechBullion: [Suede Labs Brings AI-Powered Creative Tools to Students: The Quiet Revolution in Africa’s Classrooms](https://techbullion.com/suede-labs-brings-ai-powered-creative-tools-to-students-the-quiet-revolution-in-africas-classrooms/) · January 2026
 - TechBullion: [Suede Labs Launches A Comprehensive On-Chain IP Authentication System](https://techbullion.com/suede-labs-launches-a-comprehensive-on-chain-ip-authentication-system/) · December 2025
 - Books: Five published titles on Amazon in hardcover, paperback, and Kindle, led by the two engineering guides: [The Claude Code Bible](https://www.amazon.com/dp/B0HHTMJWB4), [Codex in Production](https://www.amazon.com/dp/B0HHTF3LG1), [Proof as Infrastructure](https://www.amazon.com/dp/B0GMB2VLXQ), [Stake Your Claim](https://www.amazon.com/dp/B0GRG8LGQQ), and [The Human Authenticity Layer](https://www.amazon.com/dp/B0GD5FX6N6). Plus [The Screenshot](https://suedeai.ai/seo/book) (free in full on the web) and [The Signal Chain](https://guitar.solutions/)
 - Open source: [54 merged pull requests in 46 external repositories](https://github.com/search?q=is%3Apr+author%3AJasonColapietro+author%3ASuede-AI+is%3Amerged+-user%3AJasonColapietro+-user%3ASuede-AI&type=pullrequests) · [github.com/JasonColapietro/suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills), also at [skills.suedeai.ai](https://skills.suedeai.ai) · [github.com/Suede-AI](https://github.com/Suede-AI) · SDK, docs, brand assets

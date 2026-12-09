@@ -37,9 +37,11 @@ test("accomplishments.json is the byte-identical canonical copy", async () => {
   // 2026-12-04: link Suede Agent Studio at suedeai.app, its canonical host.
   // 2026-12-05: remove an unrelated app from the public portfolio record.
   // 2026-12-09: recount the apps: 12 iOS, 8 Android, 2 Chrome extensions.
+  // 2026-12-09: every listing is a Suede app; Chrome names and descriptions
+  // word for word; Apple's page lists twelve apps; two more coverage links.
   assert.equal(
     createHash("sha1").update(bytes).digest("hex"),
-    "28ef99497df0a91674552ae5334a42d849a406f7",
+    "49c5b43e5d03183aa300377fd03921ee6e301bcc",
   );
 });
 
