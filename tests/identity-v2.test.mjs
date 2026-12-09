@@ -46,7 +46,7 @@ test("the canonical one-liner and official-domains line are published verbatim",
 // like duplicates of the flagship (2026-11-03 audit).
 const PAGE_DESCRIPTIONS = {
   "index.html":
-    "Every Suede site, product and app in plain English: Suede Agent Studio, Suede SEO, managed AI agents, 9 iOS apps, and the link to click for each one.",
+    "Every Suede site, product and app in plain English: Suede Agent Studio, Suede SEO, managed AI agents, 12 iOS apps, and the link to click for each one.",
   "press/index.html":
     "Press kit for Suede: boilerplate, fact sheet, founder bio, approved quotes, story angles, brand assets and b-roll, with the record behind each claim.",
 };

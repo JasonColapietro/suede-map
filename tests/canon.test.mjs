@@ -7,7 +7,8 @@ import test from "node:test";
 // company name; "Suede AI", "Suede Labs AI" and "Suede Labs" survive only as
 // schema alternateName values and one "formerly known as" alias line. Facts: 54 merged PRs across 46 external repositories (33
 // substantive + 21 listings), kernel USB/IP patch at Public upstream v7 (under
-// review, not merged), nine iOS apps on Jason's developer page.
+// review, not merged), twelve iOS apps on Jason's developer page (8 Android apps on
+// Google Play), recounted 2026-12-09.
 //
 // Identity spec v2 (2026-10-19): this map is a satellite. It references the
 // canonical Organization and Person by @id and never mints its own values for
@@ -35,9 +36,10 @@ test("accomplishments.json is the byte-identical canonical copy", async () => {
   // 2026-11-21: name the company Suede; third-party headlines stay verbatim.
   // 2026-12-04: link Suede Agent Studio at suedeai.app, its canonical host.
   // 2026-12-05: remove an unrelated app from the public portfolio record.
+  // 2026-12-09: recount the apps: 12 iOS, 8 Android, 2 Chrome extensions.
   assert.equal(
     createHash("sha1").update(bytes).digest("hex"),
-    "fd7b8a19c4aa41102bd20b927cb639beca26a56d",
+    "28ef99497df0a91674552ae5334a42d849a406f7",
   );
 });
 
@@ -130,7 +132,9 @@ test("canon facts replace the retired numbers", async () => {
     assert.doesNotMatch(text, /\b4[0-8] merged pull requests|\b4[0-3] external repositories/, file);
     assert.doesNotMatch(text, /\b27 substantive/, file);
     assert.doesNotMatch(text, /Public upstream v6/, file);
-    assert.doesNotMatch(text, /\b(?:8|eight) iOS apps/i, file);
+    assert.doesNotMatch(text, /\b(?:8|eight|9|nine) iOS apps/i, file);
+    assert.doesNotMatch(text, /\b(?:6|six) Android apps/i, file);
+    assert.doesNotMatch(text, /contractor websites?/i, file);
   }
   const llms = await read("llms.txt");
   assert.match(llms, /54 merged pull requests\. 46 external repositories\./);
