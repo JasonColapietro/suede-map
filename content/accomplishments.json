@@ -147,12 +147,12 @@
     {
       "id": "android-chrome",
       "category": "Products",
-      "date": "Listings verified October 8, 2026",
-      "title": "9 iOS apps, 6 Android apps and 2 Chrome extensions",
-      "body": "Jason has shipped 9 iOS apps under his own Apple developer account, plus 6 Android apps on Google Play and 2 Chrome extensions. These are platform listings; the Android editions overlap the iOS products. Suede AI Visibility and Suede Sing are the two Chrome Web Store extensions.",
+      "date": "Listings verified December 9, 2026",
+      "title": "12 iOS apps, 8 Android apps and 2 Chrome extensions",
+      "body": "Jason has shipped 12 iOS apps under his own Apple developer account, plus 8 Android apps on Google Play and 2 Chrome extensions. These are platform listings; the Android editions overlap the iOS products. Suede AI Visibility and Suede Sing are the two Chrome Web Store extensions.",
       "links": [
         {
-          "label": "Apple developer page: 9 iOS apps",
+          "label": "Apple developer page: 12 iOS apps",
           "url": "https://apps.apple.com/us/developer/jason-colapietro/id1895958699"
         },
         {
@@ -164,7 +164,7 @@
           "url": "https://play.google.com/store/apps/details?id=ai.suede.social"
         },
         {
-          "label": "Suede Voice: Vocal Range Test",
+          "label": "Suede Voice: Singing Coach",
           "url": "https://play.google.com/store/apps/details?id=ai.suedeai.suedevoice"
         },
         {
@@ -172,12 +172,20 @@
           "url": "https://play.google.com/store/apps/details?id=ai.suede.fretpulse"
         },
         {
-          "label": "Suede AI Agents: Directory",
+          "label": "Suede Agent Studio: Follow-ups",
           "url": "https://play.google.com/store/apps/details?id=ai.suede.agents"
         },
         {
           "label": "StoryBeam Kids: Bedtime Books",
           "url": "https://play.google.com/store/apps/details?id=com.storybeamkids.app"
+        },
+        {
+          "label": "Voice Teleprompter for Video",
+          "url": "https://play.google.com/store/apps/details?id=ai.suede.eyeline"
+        },
+        {
+          "label": "Jupiter Social Magazine",
+          "url": "https://play.google.com/store/apps/details?id=com.jupitersocialfl.magazine"
         },
         {
           "label": "Suede AI Visibility — SEO & AEO Audit",
@@ -194,7 +202,7 @@
       "category": "Products",
       "date": "Portfolio record · September 2026",
       "title": "More than 30 sites, and a published app family",
-      "body": "Jason builds and operates the Suede estate: AI agent platforms first (Suede Agent Studio and Agentix), the Suede SEO practice and Suede Scan, developer infrastructure, and, as a separate product line, music and creator software such as Suede Studio, Suede Distro, Strumly, Suede Muse, Suede Social and Suede DNA. That is more than 30 live sites. Nine apps are published under Jason Colapietro’s Apple developer account. Eighteen owned brand domains carry a single canonical entity, entered at jasoncolapietro.com.",
+      "body": "Jason builds and operates the Suede estate: AI agent platforms first (Suede Agent Studio and Agentix), the Suede SEO practice and Suede Scan, developer infrastructure, and, as a separate product line, music and creator software such as Suede Studio, Suede Distro, Strumly, Suede Muse, Suede Social and Suede DNA. That is more than 30 live sites. Twelve apps are published under Jason Colapietro’s Apple developer account. Eighteen owned brand domains carry a single canonical entity, entered at jasoncolapietro.com.",
       "links": [
         {
           "label": "Explore the product estate",
