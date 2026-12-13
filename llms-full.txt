@@ -144,7 +144,7 @@ A separate Suede product line for musicians: make music, prepare a finished rele
 For guitarists and musicians who want to get better.
 
 - [GuitarHub](https://guitarhub.org): Follow guitar lessons or build a practice routine with drills for bends, arpeggios and rhythm.
-- [Strumly](https://strumly.suedeai.ai): A 24/7 AI guitar coach you chat with — it even scores your chord drills.
+- [Strumly](https://strumly.suedeai.ai): Practice with an AI guitar coach, tune your guitar and look up chords and capo positions.
 - [Suede Muse](https://muse.suedeai.ai): A creative training companion for musicians — like a personal trainer for your craft.
 - [Suede Play](https://app.suedeai.ai/create): The guided tour of Suede’s musician tools — a good starting point for players.
 - [Suede Guitar Tuner & Studio](https://fretpulse.suedeai.ai): Guitar care companion — tuner, timing trainer, rig analyzer, gear oracle.
@@ -170,9 +170,9 @@ The guitar-world publications and communities Suede runs.
 - [GuitarChords.info](https://guitarchords.info): Free tools: chord library, scales, tuner, metronome.
 - [Guitar.solutions](https://guitar.solutions): Engineering-grade reference for guitar signal chains, pickup to speaker.
 - [Guitar Services](https://guitar.services): Jason’s guitar work in one place: two guitar books, a signal chain reference, chord and scale libraries, and AI practice tools.
-- [suedeMarket gear guides](https://market.suedeai.ai/): Practical buying and selling checklists for inspecting and describing used instruments. The marketplace is retired.
+- [Suede Music Tools](https://suedeai.ai/music): Find guitar practice, singing, songwriting and release planning tools in one place.
 - [Rack & Reel](https://musictech.info/): Guides to outboard recording gear, analog studio equipment and the plugins that model it, plus recording tutorials, studio tips and a glossary.
-- [Suede NFT Studio](https://nft.suedeai.ai): Solana NFT tools: collections, metadata, and rights tracking for on-chain drops.
+- [IP Record Explorer](https://registry.suedeai.ai/explore): Look up a music registration on Base or Avalanche and check its creator address, file fingerprint and timestamp.
 - [Suede Cosmos](https://cosmos.suedeai.ai): A navigable galaxy of music — stars cluster by genre and brighten by relevance, click any to explore.
 
 ### Follow everywhere
@@ -240,7 +240,7 @@ These are **different spellings of the same names** listed in the public domain 
 - Get better at guitar: [strumly.suedeai.ai](https://strumly.suedeai.ai)
 - Nerd out about famous guitarists’ gear: [dna.suedeai.ai](https://dna.suedeai.ai)
 - Find Jason’s guitar books, guides, and tools in one place: [guitar.services](https://guitar.services)
-- Read instrument buying and selling checklists: [market.suedeai.ai](https://market.suedeai.ai/)
+- Find music tools for practice and release planning: [suedeai.ai/music](https://suedeai.ai/music)
 - Read guides to outboard gear, analog studio equipment and plugins: [musictech.info](https://musictech.info/)
 - Get my brand graded or run a creator campaign: [promo.suedeai.ai](https://promo.suedeai.ai)
 - See everything Suede has shipped, in one place: [hub.suedeai.ai](https://hub.suedeai.ai)
