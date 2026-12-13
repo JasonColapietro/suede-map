@@ -21,6 +21,22 @@ test('the map, router and crawler guides point to the live receptionist and audi
   }
 });
 
+test('the directory links directly to music tools and public records after the old services retired', () => {
+  const music = 'https://suedeai.ai/music';
+  const explore = 'https://registry.suedeai.ai/explore';
+  for (const file of ['index.html', 'llms-full.txt']) {
+    const text = read(file);
+    assert.doesNotMatch(text, /(?:market|nft)\.suedeai\.ai|retained gear advice/i, file);
+    assert.ok(text.includes(music) && text.includes(explore), file);
+    assert.match(text, /retired/i);
+  }
+  const router = map.split('<section class="sect" id="router">')[1].split('</section>')[0];
+  assert.ok(router.includes('href="' + music + '"'));
+  for (const destination of [music, explore]) {
+    assert.ok(map.includes('<a class="site" href="' + destination + '"'));
+  }
+});
+
 test('Studio audits name the membership requirement and Signal describes crawler rules', () => {
   for (const file of ['index.html', 'llms-full.txt']) {
     const text = read(file);
