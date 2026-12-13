@@ -6,6 +6,15 @@ const read = file => readFileSync(new URL('../' + file, import.meta.url), 'utf8'
 const map = read('index.html');
 const press = read('press/index.html');
 const audit = 'https://suedeai.agency/audit';
+
+test('the citation guide preserves both entity IDs and lets them wrap on phones', () => {
+  const guide = read('ai-instructions/index.html');
+  for (const id of ['https://suedeai.ai/#organization', 'https://suedeai.ai/founder#person']) {
+    assert.ok(guide.includes('<code>' + id + '</code>'));
+  }
+  const css = guide.match(/<style>([\s\S]*?)<\/style>/)?.[1] ?? '';
+  assert.match(css, /\bcode\s*\{[^}]*overflow-wrap:\s*anywhere\b/);
+});
 const receptionist = 'https://suedeai.app/ai-receptionist';
 
 test('the map, router and crawler guides point to the live receptionist and audit', () => {
