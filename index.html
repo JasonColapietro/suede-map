@@ -636,10 +636,12 @@
   footer .founder-line a:hover { color: var(--mist); text-decoration-color: var(--slate); }
 
   /* ---------- reveal ---------- */
-  .rv { opacity: 0; transform: translateY(14px); transition: opacity 500ms var(--ease), transform 500ms var(--ease); }
-  .rv.on { opacity: 1; transform: none; }
+  /* Content is visible unless the scroll observer is ready to reveal it. */
+  @media (prefers-reduced-motion: no-preference) {
+    .rv.reveal-pending:not(:focus-within) { opacity: 0; transform: translateY(14px); }
+    .rv.on { transition: opacity 500ms var(--ease), transform 500ms var(--ease); }
+  }
   @media (prefers-reduced-motion: reduce) {
-    .rv { opacity: 1; transform: none; transition: none; }
     a.site, a.door, table.ledger tbody tr { transition: none; }
   }
 
@@ -917,6 +919,16 @@
               <span class="url"><span class="dot-live"></span>suedeai.agency/audit ↗</span>
               <p class="desc">Run a free GEO audit of your homepage. Check crawler access, page titles and business details, then see which issues to fix first.</p>
             </a>
+            <a class="site" href="https://mobile.suedeai.ai/" target="_blank" rel="noopener">
+              <div class="toprow"><span class="name">Mobile app development</span></div>
+              <span class="url"><span class="dot-live"></span>mobile.suedeai.ai ↗</span>
+              <p class="desc">See iOS and Android apps Suede has shipped and request an estimate for yours.</p>
+            </a>
+            <a class="site" href="https://sales.suedeai.agency/" target="_blank" rel="noopener">
+              <div class="toprow"><span class="name">Suede sales guide</span></div>
+              <span class="url"><span class="dot-live"></span>sales.suedeai.agency ↗</span>
+              <p class="desc">Learn how to introduce a business to Suede, book an appointment and earn a commission.</p>
+            </a>
             <a class="site" href="https://press.suedeai.ai/" target="_blank" rel="noopener">
               <div class="toprow"><span class="name">Press release</span></div>
               <span class="url"><span class="dot-live"></span>press.suedeai.ai ↗</span>
@@ -932,7 +944,7 @@
 
         <div class="shelf">
           <h3>Suede Agent Studio products, one site for each job</h3>
-          <p class="shelf-sub">Nineteen products, each on its own site and each running inside <a href="https://suedeai.app" target="_blank" rel="noopener">Suede Agent Studio</a>, in four groups: <a href="https://suedeai.app/features#product-sites-find" target="_blank" rel="noopener">Find customers</a> · <a href="https://suedeai.app/features#product-sites-answer" target="_blank" rel="noopener">Answer and book</a> · <a href="https://suedeai.app/features#product-sites-sell" target="_blank" rel="noopener">Sell and get paid</a> · <a href="https://suedeai.app/features#product-sites-grow" target="_blank" rel="noopener">Market and grow</a>.</p>
+          <p class="shelf-sub">Explore 24 products in <a href="https://suedeai.app" target="_blank" rel="noopener">Suede Agent Studio</a>. Choose a group based on what you want to do. <a href="https://suedeai.app/features#product-sites-find" target="_blank" rel="noopener">Find customers</a> · <a href="https://suedeai.app/features#product-sites-answer" target="_blank" rel="noopener">Answer and book</a> · <a href="https://suedeai.app/features#product-sites-sell" target="_blank" rel="noopener">Sell and get paid</a> · <a href="https://suedeai.app/features#product-sites-grow" target="_blank" rel="noopener">Market and grow</a>.</p>
           <div class="cardgrid">
             <a class="site" href="https://prospects.suedeai.app/" target="_blank" rel="noopener">
               <div class="toprow"><span class="name">Lead finder</span></div>
@@ -953,6 +965,11 @@
               <div class="toprow"><span class="name">Website AI agent</span></div>
               <span class="url">website-agent.suedeai.app ↗</span>
               <p class="desc">Turn your site into an agent that answers visitors and qualifies leads.</p>
+            </a>
+            <a class="site" href="https://seo.suedeai.app/" target="_blank" rel="noopener">
+              <div class="toprow"><span class="name">SEO software</span></div>
+              <span class="url"><span class="dot-live"></span>seo.suedeai.app ↗</span>
+              <p class="desc">Track Google rankings, research keywords and share a site audit with a client.</p>
             </a>
             <a class="site" href="https://marketing.suedeai.app/" target="_blank" rel="noopener">
               <div class="toprow"><span class="name">Funnels and lead forms</span></div>
@@ -994,6 +1011,16 @@
               <span class="url">payments.suedeai.app ↗</span>
               <p class="desc">Estimates, invoices and pay links customers pay from their phone.</p>
             </a>
+            <a class="site" href="https://store.suedeai.app/" target="_blank" rel="noopener">
+              <div class="toprow"><span class="name">Online store</span></div>
+              <span class="url"><span class="dot-live"></span>store.suedeai.app ↗</span>
+              <p class="desc">List products, manage inventory and take card payments through your Stripe account.</p>
+            </a>
+            <a class="site" href="https://white-label.suedeai.app/" target="_blank" rel="noopener">
+              <div class="toprow"><span class="name">White-label CRM</span></div>
+              <span class="url"><span class="dot-live"></span>white-label.suedeai.app ↗</span>
+              <p class="desc">Set your own prices and give each client a workspace with your agency’s branding.</p>
+            </a>
             <a class="site" href="https://courses.suedeai.app/" target="_blank" rel="noopener">
               <div class="toprow"><span class="name">Online courses</span></div>
               <span class="url">courses.suedeai.app ↗</span>
@@ -1008,6 +1035,16 @@
               <div class="toprow"><span class="name">Video clipping</span></div>
               <span class="url">social.suedeai.app ↗</span>
               <p class="desc">Turn one recording into a week of short clips with hooks.</p>
+            </a>
+            <a class="site" href="https://planner.suedeai.app/" target="_blank" rel="noopener">
+              <div class="toprow"><span class="name">Social media planner</span></div>
+              <span class="url"><span class="dot-live"></span>planner.suedeai.app ↗</span>
+              <p class="desc">Schedule posts for several channels and let clients approve captions before they go live.</p>
+            </a>
+            <a class="site" href="https://affiliates.suedeai.app/" target="_blank" rel="noopener">
+              <div class="toprow"><span class="name">Affiliate programs</span></div>
+              <span class="url"><span class="dot-live"></span>affiliates.suedeai.app ↗</span>
+              <p class="desc">Give partners referral links, track commissions and record payouts.</p>
             </a>
             <a class="site" href="https://sites.suedeai.app/" target="_blank" rel="noopener">
               <div class="toprow"><span class="name">Website builder</span></div>
@@ -1172,6 +1209,14 @@
               <p class="desc">Things to do in Jupiter, Florida: waterfront happy hours, weekend events, beaches, parks and new restaurants in one app.</p>
             </a>
           </div>
+          <p class="shelf-sub">Prefer to use a browser?</p>
+          <div class="cardgrid">
+            <a class="site" href="https://strength.suedeai.app/" target="_blank" rel="noopener">
+              <div class="toprow"><span class="name">Suede Strength on the web</span></div>
+              <span class="url"><span class="dot-live"></span>strength.suedeai.app ↗</span>
+              <p class="desc">Review sleep, recovery and nutrition goals on your daily health dashboard.</p>
+            </a>
+          </div>
         </div>
 
         <div class="shelf">
@@ -1191,7 +1236,8 @@
             <a class="site" href="https://app.suedeai.ai/create" target="_blank" rel="noopener">
               <div class="toprow"><span class="name">Suede Create</span></div>
               <span class="url"><span class="dot-live"></span>app.suedeai.ai/create ↗</span>
-              <p class="desc">Create AI music and video in the browser. The app home address now forwards to the proof-of-creation guide; this link opens the creation screen.</p>
+              <p class="desc">Turn a prompt into a song, create a video or separate a track into stems.</p>
+              <p class="fwd">The former Suede Play address now opens Suede Create.</p>
             </a>
             <a class="site" href="https://ip.suedeai.ai/" target="_blank" rel="noopener">
               <div class="toprow"><span class="name">Artist Coordination</span></div>
@@ -1221,10 +1267,10 @@
               <span class="url"><span class="dot-live"></span>muse.suedeai.ai ↗</span>
               <p class="desc">A creative training companion for musicians — like a personal trainer for your craft.</p>
             </a>
-            <a class="site" href="https://app.suedeai.ai/create" target="_blank" rel="noopener">
-              <div class="toprow"><span class="name">Suede Play</span></div>
-              <span class="url"><span class="dot-live"></span>play.suedeai.ai ↗</span>
-              <p class="desc">The guided tour of Suede’s musician tools — a good starting point for players.</p>
+            <a class="site" href="https://sing.suedeai.ai/" target="_blank" rel="noopener">
+              <div class="toprow"><span class="name">Suede Sing</span></div>
+              <span class="url"><span class="dot-live"></span>sing.suedeai.ai ↗</span>
+              <p class="desc">Test your vocal range and watch your pitch as you sing a warmup or a song.</p>
             </a>
             <a class="site" href="https://fretpulse.suedeai.ai" target="_blank" rel="noopener">
               <div class="toprow"><span class="name">Suede Guitar Tuner &amp; Studio</span></div>
@@ -1239,9 +1285,9 @@
           <p class="shelf-sub">Agent payments in digital dollars, public token code, agent identity contracts, and developer infrastructure.</p>
           <div class="cardgrid">
             <a class="site" href="https://perform.suedeai.ai/" target="_blank" rel="noopener">
-              <div class="toprow"><span class="name">Suede ACP</span></div>
-              <span class="url"><span class="dot-live"></span>acp.suedeai.ai ↗</span>
-              <p class="desc">The business signup desk for agent commerce — set up what you sell so AI agents can buy it, per call, in digital dollars.</p>
+              <div class="toprow"><span class="name">Suede Performance Engine</span></div>
+              <span class="url"><span class="dot-live"></span>perform.suedeai.ai ↗</span>
+              <p class="desc">Check how ready your business or API is to sell to AI agents over ACP and x402.</p>
             </a>
             <a class="site" href="https://promo.suedeai.ai" target="_blank" rel="noopener">
               <div class="toprow"><span class="name">Suede Promo</span></div>
@@ -1267,6 +1313,11 @@
               <div class="toprow"><span class="name">Suede Producer Discovery</span> <span class="tag-dev">dev</span></div>
               <span class="url"><span class="dot-live"></span>discovery.suedeai.ai ↗</span>
               <p class="desc">Where other AI agents look up Producer: the machine-readable files that list its paid services and how to call them.</p>
+            </a>
+            <a class="site" href="https://x402.suedeai.ai/" target="_blank" rel="noopener">
+              <div class="toprow"><span class="name">Music, video and image APIs</span></div>
+              <span class="url"><span class="dot-live"></span>x402.suedeai.ai ↗</span>
+              <p class="desc">Compare the price of each API call and see how to pay in USDC on Base using x402.</p>
             </a>
             <a class="site" href="https://docs.suedeai.ai/" target="_blank" rel="noopener">
               <div class="toprow"><span class="name">Suede Developer Docs</span> <span class="tag-dev">dev</span></div>
@@ -1383,7 +1434,7 @@
               <tr><td class="mono">johnnysuedeart.com</td><td class="quiet mono">→ <a href="https://johnnysuede.com/art/" target="_blank" rel="noopener">johnnysuede.com/art</a></td></tr>
               <tr><td class="mono">johnnysuedemusic.com</td><td class="quiet mono">→ <a href="https://johnnysuede.com/music/" target="_blank" rel="noopener">johnnysuede.com/music</a></td></tr>
               <tr><td class="mono">colapietro.stream</td><td class="quiet mono">→ <a href="https://suedeai.ai/blog" target="_blank" rel="noopener">suedeai.ai/blog</a></td></tr>
-              <tr><td class="mono"><a href="https://suedeai.agency/" target="_blank" rel="noopener">audit.suedeai.ai</a></td><td class="quiet mono">→ scan.suedeai.ai</td></tr>
+              <tr><td class="mono">audit.suedeai.ai</td><td class="quiet mono">→ <a href="https://suedeai.ai/seo/ai-citation-check" target="_blank" rel="noopener">suedeai.ai/seo/ai-citation-check</a></td></tr>
               <tr><td class="mono">flagship.suedeai.ai</td><td class="quiet mono">→ <a href="https://suedeai.ai/" target="_blank" rel="noopener">suedeai.ai</a></td></tr>
             </tbody>
           </table>
@@ -1416,12 +1467,17 @@
           <tr><td>Check which AI crawlers my site allows</td><td class="mono"><a href="https://signal.suedeai.ai" target="_blank" rel="noopener">signal.suedeai.ai</a></td></tr>
           <tr><td>Answer calls and book appointments with an AI receptionist</td><td class="mono"><a href="https://suedeai.app/ai-receptionist" target="_blank" rel="noopener">suedeai.app/ai-receptionist</a></td></tr>
           <tr><td>Run a free GEO audit and see which website issues to fix first</td><td class="mono"><a href="https://suedeai.agency/audit" target="_blank" rel="noopener">suedeai.agency/audit</a></td></tr>
-          <tr><td>Set my business up to sell to AI agents</td><td class="mono"><a href="https://perform.suedeai.ai/" target="_blank" rel="noopener">acp.suedeai.ai</a></td></tr>
+          <tr><td>Get an estimate for an iOS or Android app</td><td class="mono"><a href="https://mobile.suedeai.ai/" target="_blank" rel="noopener">mobile.suedeai.ai</a></td></tr>
+          <tr><td>See how Suede sales commissions work</td><td class="mono"><a href="https://sales.suedeai.agency/" target="_blank" rel="noopener">sales.suedeai.agency</a></td></tr>
+          <tr><td>Check if my business is ready to sell to AI agents</td><td class="mono"><a href="https://perform.suedeai.ai/" target="_blank" rel="noopener">perform.suedeai.ai</a></td></tr>
           <tr><td>Build on Suede’s APIs as a developer</td><td class="mono"><a href="https://docs.suedeai.ai/" target="_blank" rel="noopener">docs.suedeai.ai</a></td></tr>
           <tr><td>Know who Jason is</td><td class="mono"><a href="https://suedeai.ai/founder" target="_blank" rel="noopener">suedeai.ai/founder</a></td></tr>
           <tr><td>Protect my voice from AI clones</td><td class="mono"><a href="https://suedeai.org/ai-voice-protection/" target="_blank" rel="noopener">suedeai.org/ai-voice-protection</a></td></tr>
           <tr><td>Put my face and likeness on the record</td><td class="mono"><a href="https://suedeai.org/ai-likeness-protection/" target="_blank" rel="noopener">suedeai.org/ai-likeness-protection</a></td></tr>
           <tr><td>Release a song to streaming services</td><td class="mono"><a href="https://distro.suedeai.ai" target="_blank" rel="noopener">distro.suedeai.ai</a></td></tr>
+          <tr><td>Check the cost of generating music, video or images with x402</td><td class="mono"><a href="https://x402.suedeai.ai/" target="_blank" rel="noopener">x402.suedeai.ai</a></td></tr>
+          <tr><td>Check my sleep and recovery in a browser</td><td class="mono"><a href="https://strength.suedeai.app/" target="_blank" rel="noopener">strength.suedeai.app</a></td></tr>
+          <tr><td>Practice singing with live pitch feedback</td><td class="mono"><a href="https://sing.suedeai.ai/" target="_blank" rel="noopener">sing.suedeai.ai</a></td></tr>
           <tr><td>Make music with AI and keep the master</td><td class="mono"><a href="https://studio.suedeai.ai" target="_blank" rel="noopener">studio.suedeai.ai</a></td></tr>
           <tr><td>Try the Artist Coordination demo with fictional records</td><td class="mono"><a href="https://ip.suedeai.ai/" target="_blank" rel="noopener">ip.suedeai.ai</a></td></tr>
           <tr><td>Find a guitar lesson or practice drill</td><td class="mono"><a href="https://guitarhub.org" target="_blank" rel="noopener">guitarhub.org</a></td></tr>
@@ -1554,6 +1610,7 @@
     <p>Suede retired its gear marketplace, suedeMarket, and Suede NFT Studio. We checked the music tools directory and public IP records on December&nbsp;13,&nbsp;2026.</p>
     <p>The Rack &amp; Reel, press release and Artist Coordination cards were added and checked November&nbsp;19,&nbsp;2026.</p>
     <p>On December&nbsp;13,&nbsp;2026, we checked the AI receptionist page and the free GEO audit at their current addresses.</p>
+    <p>On December&nbsp;13,&nbsp;2026, we verified links for mobile app development, sales, Suede Strength, Suede Sing, the x402 APIs and the Performance Engine. We also checked the Studio pages for SEO, stores, white-label CRM, social media planning and affiliate programs.</p>
     <p>On December&nbsp;9,&nbsp;2026, we added the Suede Strength, Voice Teleprompter for Videos and Jupiter Social Magazine App Store cards after each listing answered a live request that day, and checked the app counts against Jason’s Apple developer page and Google Play developer page.</p>
     <p>On December&nbsp;1,&nbsp;2026, we checked GuitarHub’s lesson site, the Suede Social forum and its redirect, and both mobile app listings.</p>
     <p>On December&nbsp;4,&nbsp;2026, we checked the main-site strip at the top of the map, Suede Agent Studio at suedeai.app, The Screenshot at suedeai.ai/seo/book, the Suede Voice and Suede AI Generator App Store listings, and the jasoncolapietro.xyz destination.</p>
@@ -1582,15 +1639,22 @@
 
   /* scroll reveal */
   var items = document.querySelectorAll('.rv');
-  if (reduced || !('IntersectionObserver' in window)) {
-    items.forEach(function (el) { el.classList.add('on'); });
-  } else {
+  if (!reduced && 'IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); }
+        if (!e.isIntersecting) return;
+        e.target.classList.remove('reveal-pending');
+        e.target.classList.add('on');
+        io.unobserve(e.target);
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
-    items.forEach(function (el) { io.observe(el); });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
+    items.forEach(function (el) {
+      // A tall directory can fill the viewport without 5% of it being in view.
+      var box = el.getBoundingClientRect();
+      if (box.height >= window.innerHeight || box.top < window.innerHeight) return;
+      io.observe(el);
+      el.classList.add('reveal-pending');
+    });
   }
 
   /* hero constellation */

@@ -40,6 +40,11 @@ Claim boundary: this public operating map documents public pages, links, filings
 - [Suede](https://suedeai.ai): The company site: agent platforms, white-label agent platforms and managed agents.
 - [Founder page](https://suedeai.ai/founder): Jason Colapietro, founder and CEO of Suede, who publishes under the pen name Johnny Suede. The main record of his work.
 - [suedeai.org](https://suedeai.org): Suede's research and investor site.
+- [Mobile app development](https://mobile.suedeai.ai/) shows examples of iOS and Android apps and lets you request an estimate.
+- [Suede sales guide](https://sales.suedeai.agency/) explains the work and commissions for sales representatives.
+- [Suede Strength on the web](https://strength.suedeai.app/) shows daily sleep, recovery and nutrition goals.
+- [Suede Sing](https://sing.suedeai.ai/) offers a vocal range test and real-time pitch feedback.
+- [Music, video and image APIs](https://x402.suedeai.ai/) lists pay-per-call prices and x402 payment details.
 - [Suede Hub](https://hub.suedeai.ai): Live, browsable index of every shipped product.
 - [Suede Docs](https://docs.suedeai.ai): Developer documentation, mirroring github.com/Suede-AI/suede-docs.
 
