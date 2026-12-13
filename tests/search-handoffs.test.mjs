@@ -1,0 +1,67 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+
+const read = file => readFileSync(new URL('../' + file, import.meta.url), 'utf8');
+const map = read('index.html');
+const press = read('press/index.html');
+const audit = 'https://suedeai.agency/audit';
+const receptionist = 'https://suedeai.app/ai-receptionist';
+
+test('the map, router and crawler guides point to the live receptionist and audit', () => {
+  for (const file of ['index.html', 'llms.txt', 'llms-full.txt']) {
+    const text = read(file);
+    for (const destination of [audit, receptionist]) assert.ok(text.includes(destination), file + ' needs ' + destination);
+    assert.ok(!/receptionist\.suedeai\.app|optimize\.suedeai\.ai/.test(text), file);
+  }
+  const router = map.split('<section class="sect" id="router">')[1].split('</section>')[0];
+  for (const destination of [audit, receptionist]) {
+    assert.ok(map.includes('<a class="site" href="' + destination + '"'), destination);
+    assert.ok(router.includes('href="' + destination + '"'), destination);
+  }
+});
+
+test('Studio audits name the membership requirement and Signal describes crawler rules', () => {
+  for (const file of ['index.html', 'llms-full.txt']) {
+    const text = read(file);
+    assert.ok(/SEO audit (?:is )?free to all members/i.test(text), file);
+    assert.ok(/robots\.txt/i.test(text), file);
+    assert.ok(!/what ChatGPT, Claude, and Perplexity can read|answer every call/i.test(text), file);
+  }
+});
+
+test('the press record and machine guide retain the operator and credential deep links', () => {
+  for (const file of ['press/index.html', 'llms.txt']) {
+    const text = read(file);
+    assert.ok(text.includes('https://suedeai.ai/ai-operations#who-runs-it'), file);
+    assert.ok(text.includes('https://suedeai.ai/seo/evidence#training-credentials'), file);
+    assert.ok(!text.includes('https://seo.suedeai.ai/'), file);
+  }
+});
+
+test('the book cover links to the canonical book and the source edition remains available', () => {
+  for (const page of [map, press]) {
+    const books = page.split('id="accomplishment-books"')[1].split('</article>')[0];
+    assert.ok(books.includes('href="https://suedeai.ai/seo/book"><img'));
+    assert.equal((books.match(/the-screenshot-cover\.jpg/g) || []).length, 1);
+    assert.ok(books.includes('href="https://github.com/JasonColapietro/suede-geo-book"'));
+  }
+});
+
+test('the press kit has one main landmark containing its heading and records', () => {
+  assert.equal((press.match(/<main\b/g) || []).length, 1);
+  const main = press.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
+  assert.ok(main?.includes('<h1>'));
+  assert.ok(main.includes('id="accomplishments"'));
+  // Quote attributions use their own <footer> inside the article.
+  assert.ok(!main.includes('aria-label="Site navigation"') && !main.includes('<footer class="end"'));
+});
+
+test('the map and press kit publish their actual sitemap dates in structured data', () => {
+  const sitemap = read('sitemap.xml');
+  for (const [path, html] of [['', map], ['press/', press]]) {
+    const lastmod = sitemap.split('<loc>https://map.suedeai.ai/' + path + '</loc>')[1]?.match(/<lastmod>([^<]+)/)?.[1];
+    assert.ok(lastmod);
+    assert.equal(html.match(/"dateModified": "([^"]+)"/)?.[1], lastmod, path);
+  }
+});

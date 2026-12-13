@@ -60,15 +60,15 @@ Grouped by what you’d want to do, not by how they’re built. The business too
 
 Suede’s main line of work: agent platforms for your business, white-labelled agent platforms for agencies and their clients, and agents Suede builds and runs for you. **Build in Agent Studio. Track earnings in Agentix. Two different tools.**
 
-- [Suede Agent Studio: where you build](https://suedeai.app): Agency software with AI agents: client prospecting, a free SEO audit tool, proposals, a CRM, an AI receptionist and weekly client reports. Build agents for the work that repeats and watch every run. No code needed.
+- [Suede Agent Studio: where you build](https://suedeai.app): Build AI agents without code, review each run and send weekly client reports. Use Suede CRM to track prospects and proposals. The SEO audit is free to all members.
 - [White-label agent platforms](https://suedeai.ai/white-label): For agencies: Suede builds and runs an agent platform under your brand, for your clients. Scoped per engagement.
 - [Managed AI agents](https://suedeai.ai/managed-ai-agents): Suede builds, runs and tunes AI agents for your business. Every run is visible in Agent Studio.
 - [AI operations](https://suedeai.ai/ai-operations): The ongoing side of managed agents: Suede keeps your agents and automated workflows running and tuned, with every run visible in Agent Studio.
 - [Forward-deployed engineering](https://suedeai.ai/forward-deployed-engineer): Founder-led: Jason works inside your team to put AI agents into how the company actually works. Also offered as a fractional Chief AI Officer.
 - [Suede SEO](https://suedeai.agency/): Ask ChatGPT for the best tool in your field and it names two or three companies. Suede SEO captures what the engines say about you, with dates and screenshots, then repairs the pages they read — a retainer across GEO, PR, reputation and search.
 - [Agentix — just the scoreboard](https://agentix.suedeai.ai): Nothing is built here. It only tracks what the agents you launched in Agent Studio are earning, call by call.
-- [Suede Signal](https://signal.suedeai.ai): A free AI-readiness audit. Paste your web address and see what ChatGPT, Claude, and Perplexity can read on your site, what’s missing, and exactly what to fix.
-- [Suede Audit](https://optimize.suedeai.ai/): A free check of how ready your public website is for search and AI discovery. You get a score and a prioritized list of repairs.
+- [Suede Signal](https://signal.suedeai.ai): Enter your website address to see which AI crawlers your robots.txt file allows and whether your site publishes llms.txt. The check is free.
+- [Suede Audit](https://suedeai.agency/audit): Run a free GEO audit of your homepage. Check crawler access, page titles and business details, then see which issues to fix first.
 - [Press release](https://press.suedeai.ai/): The press release on The Manifest’s Florida AI deployment list as of Oct. 31, 2026, with bios, a logo, a headshot and a press contact.
 - [Suede API](https://api.suedeai.ai): The machine-to-machine doorway. For developers; everyone else can skip it.
 
@@ -78,10 +78,10 @@ Nineteen products, each on its own site and each running inside [Suede Agent Stu
 
 - [Lead finder](https://prospects.suedeai.app/): Find local businesses by trade and city, audit each site and pitch the fix.
 - [Google reviews](https://reviews.suedeai.app/): Ask every customer for a review and reply to each one in your tone.
-- [AI search visibility](https://geo.suedeai.app/): Get cited by AI assistants and let agents quote, book or buy.
+- [AI search visibility](https://geo.suedeai.app/): Check site readiness for free. Track brand mentions and citations with paid AI answer checks, or hire Suede to set up purchases through agents.
 - [Website AI agent](https://website-agent.suedeai.app/): Turn your site into an agent that answers visitors and qualifies leads.
 - [Funnels and lead forms](https://marketing.suedeai.app/): Publish one offer, capture the brief and see which source pays.
-- [AI receptionist](https://receptionist.suedeai.app/): Answer every call, book the job and text back the calls you miss.
+- [AI receptionist](https://suedeai.app/ai-receptionist): Answer calls with your business hours and prices, take messages and book open appointments on your calendar.
 - [Unified inbox](https://inbox.suedeai.app/): Texts, email, chat and social in one inbox, answered in seconds.
 - [Online booking](https://booking.suedeai.app/): Booking pages with reminders that fill the calendar and cut no-shows.
 - [Follow-up automation](https://automations.suedeai.app/): Text every new lead in seconds and follow up until they reply.
@@ -224,8 +224,9 @@ These are **different spellings of the same names** listed in the public domain 
 - Check what my agents have earned: [agentix.suedeai.ai](https://agentix.suedeai.ai)
 - See what ChatGPT tells buyers about my business, and fix it: [suedeai.agency](https://suedeai.agency/)
 - I want AI systems to find my business: [Suede SEO](https://suedeai.agency/?utm_source=map)
-- See for free what ChatGPT, Claude, and Perplexity can read on my site: [signal.suedeai.ai](https://signal.suedeai.ai)
-- Get a free AI discovery and SEO readiness score, with a repair list: [optimize.suedeai.ai](https://optimize.suedeai.ai/)
+- Check which AI crawlers my site allows: [signal.suedeai.ai](https://signal.suedeai.ai)
+- Answer calls and book appointments with an AI receptionist: [suedeai.app/ai-receptionist](https://suedeai.app/ai-receptionist)
+- Run a free GEO audit and see which website issues to fix first: [suedeai.agency/audit](https://suedeai.agency/audit)
 - Set my business up to sell to AI agents: [acp.suedeai.ai](https://perform.suedeai.ai/)
 - Build on Suede’s APIs as a developer: [docs.suedeai.ai](https://docs.suedeai.ai/)
 - Know who Jason is: [suedeai.ai/founder](https://suedeai.ai/founder)

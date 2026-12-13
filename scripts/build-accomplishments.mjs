@@ -2,7 +2,13 @@
 // Entry dates stay in the JSON as provenance; no surface publishes them.
 import { readFileSync, writeFileSync } from 'node:fs';
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
-const data = JSON.parse(read('content/accomplishments.json'));
+// Keep the source snapshot byte-identical. Resolve its relocated records for
+// both the public pages and llms.txt, including the original evidence anchors.
+const data = JSON.parse(read('content/accomplishments.json'), (key, value) => {
+ if ((key !== 'url' && key !== 'source') || typeof value !== 'string') return value;
+ if (value === 'https://seo.suedeai.ai/#operations') return 'https://suedeai.ai/ai-operations#who-runs-it';
+ return value.replace(/^https:\/\/seo\.suedeai\.ai\/(?=evidence\b|book\b|assets\/credentials\/)/, 'https://suedeai.ai/seo/');
+});
 const targets = JSON.parse(read('content/accomplishments-targets.json'));
 // A bare origin (https://host) is the same page as https://host/; emit the
 // canonical trailing-slash form so crawlers do not see two URLs for one page.
@@ -17,7 +23,7 @@ const bookCover = (record, link) => {
  if (record.id !== 'books') return '';
  const slugs = {'B0HHTMJWB4':'claude-code-bible','B0HHTF3LG1':'codex-in-production','B0GMB2VLXQ':'proof-as-infrastructure','B0GRG8LGQQ':'stake-your-claim','B0GD5FX6N6':'human-authenticity-layer'};
  let slug = Object.entries(slugs).find(([key]) => link.url.includes(key))?.[1];
- if (['https://suedeai.ai/seo/book','https://github.com/JasonColapietro/suede-geo-book'].includes(link.url.replace(/\/$/, ''))) slug = 'the-screenshot';
+ if (link.url.replace(/\/$/, '') === 'https://suedeai.ai/seo/book') slug = 'the-screenshot';
  if (['https://guitar.solutions','https://strumly.suedeai.ai/book'].includes(link.url.replace(/\/$/, ''))) slug = 'the-signal-chain';
  if (!slug) return '';
  return `<img src="https://suedeai.ai/books/${slug}-cover.${slug === 'the-signal-chain' ? 'webp' : 'jpg'}" alt="Cover of ${esc(link.label)}" width="80" height="128" loading="lazy" style="display:block;object-fit:contain;max-width:100%;margin-bottom:0.75rem">`;
