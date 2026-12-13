@@ -142,6 +142,17 @@ test("canon facts replace the retired numbers", async () => {
   }
 });
 
+test("each guest biography fits its copy button word count including the profile URL", async () => {
+  const press = await read("press/index.html");
+  for (const count of [25, 50, 150]) {
+    const bio = press.split('<p id="guest-' + count + '">')[1].split("</p>")[0];
+    assert.equal(bio.trim().split(/\s+/).length, count, "guest-" + count);
+    assert.ok(press.includes('data-copy="guest-' + count + '"'));
+    assert.ok(bio.endsWith("https://suedeai.ai/founder"));
+    assert.match(bio, /Johnny Suede/);
+  }
+});
+
 test("the current founder introduction and press kit cite both verified accounts and the contribution breakdown", async () => {
   const map = await read("index.html");
   const press = await read("press/index.html");
