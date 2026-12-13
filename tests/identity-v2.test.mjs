@@ -65,6 +65,25 @@ test("each map page carries its own description, never the flagship's company li
   assert.match(await read("index.html"), /<title>Suede Universe Map: /);
 });
 
+for (const file of ["index.html", "press/index.html", "ai-instructions/index.html"]) {
+  test(`${file} describes the shared Suede artwork on Open Graph and X`, async () => {
+    const html = await read(file);
+    const values = (key) => {
+      const attribute = key.startsWith("og:") ? "property" : "name";
+      const tag = new RegExp(`<meta ${attribute}="${key}" content="([^"]*)">`, "g");
+      return [...html.matchAll(tag)].map((m) => m[1]);
+    };
+    const image = "https://app.suedeai.ai/opengraph.png";
+    const alt = "Suede’s “Creative tools for artists” headline sits beside a mint waveform, with “Music, media and rights” below.";
+    assert.deepEqual(values("og:image"), [image]);
+    assert.deepEqual(values("twitter:image"), [image]);
+    assert.deepEqual(values("og:image:alt"), [alt]);
+    assert.deepEqual(values("twitter:image:alt"), [alt]);
+    assert.deepEqual(values("og:image:width"), ["1200"]);
+    assert.deepEqual(values("og:image:height"), ["630"]);
+  });
+}
+
 test("banned claims stay off every served file", async () => {
   const banned = [
     /Suede Foundation/,
