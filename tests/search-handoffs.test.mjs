@@ -30,6 +30,51 @@ test('the map, router and crawler guides point to the live receptionist and audi
   }
 });
 
+test('the Map stays visible before scripts run and long product sections do not wait for a scroll threshold', () => {
+  assert.doesNotMatch(map, /\.rv\s*\{[^}]*opacity:\s*0/);
+  assert.ok(map.includes('.rv.reveal-pending:not(:focus-within)'));
+  assert.match(map, /if \(box\.height >= window\.innerHeight \|\| box\.top < window\.innerHeight\) return;/);
+  assert.match(map, /threshold: 0 \}/);
+  assert.ok(map.indexOf('io.observe(el)') < map.indexOf("el.classList.add('reveal-pending')"));
+  assert.ok(map.includes("e.target.classList.remove('reveal-pending')"));
+});
+
+test('all 24 Studio product links follow the feature groups, including the receptionist on the main site', () => {
+  const products = map.split('<h3>Suede Agent Studio products, one site for each job</h3>')[1].split('<div class="shelf">')[0];
+  const names = [
+    'prospects', 'reviews', 'geo', 'website-agent', 'seo', 'marketing',
+    'receptionist', 'inbox', 'booking', 'automations',
+    'crm', 'proposals', 'payments', 'store', 'white-label', 'courses',
+    'email', 'social', 'planner', 'affiliates', 'sites', 'reports', 'workflows', 'companies',
+  ];
+  const expected = names.map(name => name === 'receptionist' ? receptionist : 'https://' + name + '.suedeai.app/');
+  assert.deepEqual([...products.matchAll(/<a class="site" href="([^"]+)"/g)].map(m => m[1]), expected);
+  assert.ok(products.includes('24 products'));
+});
+
+test('previously disconnected services, Sing and x402 have a card and a direct wayfinding link', () => {
+  const router = map.split('<section class="sect" id="router">')[1].split('</section>')[0];
+  const full = read('llms-full.txt');
+  for (const host of ['mobile.suedeai.ai', 'sales.suedeai.agency', 'strength.suedeai.app', 'sing.suedeai.ai', 'x402.suedeai.ai']) {
+    const url = 'https://' + host + '/';
+    assert.ok(map.includes('<a class="site" href="' + url + '"'), host);
+    assert.ok(router.includes('href="' + url + '"'), host);
+    assert.ok(read('llms.txt').includes('](' + url + ')'), host);
+    assert.equal(full.split('](' + url + ')').length - 1, 2, host);
+  }
+});
+
+test('current product labels agree with the public destinations and retain the App Store list', () => {
+  assert.equal(map.split('<a class="site" href="https://app.suedeai.ai/create"').length - 1, 1);
+  assert.equal(map.split('<a class="site" href="https://apps.apple.com/').length - 1, 12);
+  for (const file of ['index.html', 'llms-full.txt']) {
+    const text = read(file);
+    assert.ok(text.includes('Suede Performance Engine') && text.includes('https://perform.suedeai.ai/'), file);
+    assert.ok(text.includes('https://suedeai.ai/seo/ai-citation-check'), file);
+    assert.doesNotMatch(text, /[>\[]acp\.suedeai\.ai|→ scan\.suedeai\.ai|guided tour of Suede’s musician tools/i, file);
+  }
+});
+
 test('the directory links directly to music tools and public records after the old services retired', () => {
   const music = 'https://suedeai.ai/music';
   const explore = 'https://registry.suedeai.ai/explore';
