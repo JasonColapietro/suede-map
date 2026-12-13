@@ -24,7 +24,7 @@ test('merged contribution proof searches cover both verified author accounts', (
       if (!authors.some((term) => ['author:JasonColapietro', 'author:Suede-AI'].includes(term))) continue;
       searches++;
       assert.deepEqual(authors, ['author:JasonColapietro', 'author:Suede-AI'],
-        `${file}: the 54-PR record includes contributions from both verified accounts`);
+        `${file}: the contribution record covers both verified accounts`);
       for (const term of ['is:pr', 'is:merged', '-user:JasonColapietro', '-user:Suede-AI']) {
         assert.ok(terms.includes(term), `${file}: proof search is missing ${term}`);
       }

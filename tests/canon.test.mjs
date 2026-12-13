@@ -5,8 +5,9 @@ import test from "node:test";
 
 // Estate canon, 2026-09-19. Name ruling 2026-11-21: "Suede" is the one
 // company name; "Suede AI", "Suede Labs AI" and "Suede Labs" survive only as
-// schema alternateName values and one "formerly known as" alias line. Facts: 54 merged PRs across 46 external repositories (33
-// substantive + 21 listings), kernel USB/IP patch at Public upstream v7 (under
+// schema alternateName values and one "formerly known as" alias line. The
+// current contribution record and the September 2026 snapshot are distinct.
+// The kernel USB/IP patch remains separate at Public upstream v7 (under
 // review, not merged), twelve iOS apps on Jason's developer page (8 Android apps on
 // Google Play), recounted 2026-12-09.
 //
@@ -139,10 +140,48 @@ test("canon facts replace the retired numbers", async () => {
     assert.doesNotMatch(text, /\b(?:6|six) Android apps/i, file);
     assert.doesNotMatch(text, /contractor websites?/i, file);
   }
-  const llms = await read("llms.txt");
+});
+
+test("the current founder introduction and press kit cite both verified accounts and the contribution breakdown", async () => {
+  const map = await read("index.html");
+  const press = await read("press/index.html");
+  const summary = (await read("llms.txt")).split("<!-- accomplishments:start -->")[0];
+  const full = await read("llms-full.txt");
+  const intro = map.split("Level 1 · The person")[1].split('<div class="ledger-scroll">')[0];
+  const numbers = press.split('<section id="numbers">')[1].split("</section>")[0];
+  const totals = "63 merged pull requests across 54 external repositories";
+  const record = "https://suedeai.ai/open-source-contributions.json";
+  for (const [name, part] of Object.entries({ intro, numbers, summary, full })) {
+    const text = part.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ");
+    assert.ok(text.includes(totals), name);
+    assert.match(text, /JasonColapietro and Suede-AI GitHub accounts/, name);
+    assert.match(text, /41 substantive code or documentation contributions and 22 accepted directory or registry listings/, name);
+    assert.ok(part.includes(record), name);
+  }
+  for (const id of ["bp-long", "bio-short", "guest-50", "guest-150"]) {
+    const bio = press.split(`<p id="${id}">`)[1].split("</p>")[0];
+    assert.ok(bio.includes(totals), id);
+    assert.ok(full.includes(bio), `${id} also appears in the full text`);
+  }
+  // The canonical record includes a listing verified by its historical merge commit.
+  for (const part of [intro, press]) {
+    assert.ok(part.includes(`href="${record}" target="_blank" rel="noopener">${totals}</a>`));
+  }
+  assert.ok(full.includes(`[${totals}](${record})`), "full text proof link");
+  assert.doesNotMatch(press, /Before Suede, Jason two decades/);
+});
+
+test("the dated accomplishments, September table and pre-platform story retain their original figures", async () => {
+  const llms = (await read("llms.txt")).split("<!-- accomplishments:start -->")[1];
   assert.match(llms, /54 merged pull requests\. 46 external repositories\./);
-  assert.match(llms, /33 substantive code or documentation contributions and 21 accepted listings/);
+  assert.match(llms, /As of September 2026, .*33 substantive code or documentation contributions and 21 accepted listings/);
   assert.match(llms, /Public upstream v7/);
+  for (const file of ["index.html", "llms-full.txt"]) {
+    assert.match(await read(file), /54 pull requests merged across 46 external repositories.*as of September 2026: 33 code or documentation contributions and 21 accepted listings/, file);
+  }
+  for (const file of ["press/index.html", "llms-full.txt"]) {
+    assert.match(await read(file), /Before building agent platforms, Jason Colapietro.*54 merged across 46 open-source repositories/, file);
+  }
 });
 
 test("every served page is self-canonical on https://map.suedeai.ai and matches the sitemap", async () => {

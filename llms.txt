@@ -2,7 +2,7 @@
 
 > Suede is an agentic platform company founded in 2024 by engineer Jason Colapietro in West Palm Beach, Florida. It builds and runs AI agent platforms that businesses use to manage their work, and white-labels them for agencies and their clients. The Suede Universe Map is the plain-English, live-verified map of every public Suede site, app and tool: what each is for, how they connect, and which link to click.
 
-Founder: Jason Colapietro is an engineer, author, and the founder and CEO of Suede. He has 54 pull requests merged across 46 open-source repositories he does not maintain, including Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 12 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede. His founder page, the main record, is https://suedeai.ai/founder.
+Founder: Jason Colapietro is an engineer, author, and the founder and CEO of Suede. His open-source record spans 63 merged pull requests across 54 external repositories, including Jest, Adobe React Spectrum, Backstage and the Polkadot SDK. The December 13, 2026 count covers the JasonColapietro and Suede-AI GitHub accounts. It includes 41 substantive code or documentation contributions and 22 accepted directory or registry listings of his work. The Linux USB/IP submission is separate. He has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production. He has shipped 12 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede. His founder page, the main record, is https://suedeai.ai/founder.
 
 ## Entity
 
@@ -45,8 +45,8 @@ Claim boundary: this public operating map documents public pages, links, filings
 
 ## Optional
 
-- [Every merged pull request outside Jason's own repositories](https://github.com/search?q=is%3Apr+author%3AJasonColapietro+author%3ASuede-AI+is%3Amerged+-user%3AJasonColapietro+-user%3ASuede-AI&type=pullrequests): the live GitHub search behind the open-source count.
-- [Machine-readable merged-PR record](https://suedeai.ai/open-source-contributions.json)
+- [Merged pull requests from both verified accounts in external repositories](https://github.com/search?q=is%3Apr+author%3AJasonColapietro+author%3ASuede-AI+is%3Amerged+-user%3AJasonColapietro+-user%3ASuede-AI&type=pullrequests): live GitHub search.
+- [Machine-readable contribution record](https://suedeai.ai/open-source-contributions.json): the source for the totals, including the historical listing verified by its merge commit.
 - [Apple developer page](https://apps.apple.com/us/developer/jason-colapietro/id1895958699): 12 iOS apps.
 
 <!-- accomplishments:start -->
