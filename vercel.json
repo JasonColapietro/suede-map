@@ -16,5 +16,18 @@
       "destination": "https://suedeai.ai/proof-of-creation",
       "permanent": false
     }
+  ],
+  "rewrites": [
+    { "source": "/agents.md", "destination": "/llms.txt" },
+    { "source": "/AGENTS.md", "destination": "/llms.txt" }
+  ],
+  "headers": [
+    {
+      "source": "/(agents|AGENTS).md",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
+        { "key": "X-Robots-Tag", "value": "noindex" }
+      ]
+    }
   ]
 }
