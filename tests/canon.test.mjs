@@ -88,13 +88,21 @@ test("no schema node lists the canonical name \"Suede\" as an alternate name", a
   }
 });
 
+// Owner naming rule 2 (2026-12-21): "Suede AI is a current name. Use it in
+// page titles, the first FAQ and repeated lines such as footers." Suede goes
+// first, in one of two exact forms: the label form "Suede (Suede AI)" for
+// titles and credit lines, and the sentence form "Suede (also known as Suede
+// AI)" where Suede is the subject of a sentence. Nothing else.
+const NAME_FORMS = [/Suede \(Suede AI\)/g, /Suede \(also known as Suede AI\)/g];
+const withoutNameForms = (text) => NAME_FORMS.reduce((out, form) => out.replace(form, ""), text);
+
 test("no Suede AI or Suede Labs name in titles, meta, Open Graph, or Twitter cards", async () => {
   for (const file of HTML) {
     const html = await read(file);
     const head = [
       ...html.matchAll(/<title>[^<]*<\/title>|<meta\s[^>]*content="[^"]*"[^>]*>/gi),
     ].map((m) => m[0]);
-    for (const tag of head) assert.doesNotMatch(tag, /Suede (?:AI|Labs)\b/i, `${file}: ${tag}`);
+    for (const tag of head) assert.doesNotMatch(withoutNameForms(tag), /Suede (?:AI|Labs)\b/i, `${file}: ${tag}`);
   }
 });
 
@@ -113,6 +121,7 @@ const NAME_EXEMPT = [
   /Suede Labs (?:Launches A Comprehensive|Brings AI-Powered|Advances in the Avalanche|and Top Competitors)/g,
   /Suede AI (?:vs\. Profound|opens SEO cohort)/g,
   /Suede AI (?:Generator|Agents: Directory|Visibility)/g,
+  ...NAME_FORMS,
 ];
 const NAME_SURFACES = [...SERVED, "ai-instructions/index.html", "404.html", "llms-full.txt", "content/accomplishments.json", "docs/accomplishments.md", "sitemap.xml"];
 
@@ -122,6 +131,44 @@ test("public copy names the company Suede, never Suede AI or Suede Labs", async 
     for (const exempt of NAME_EXEMPT) text = text.replace(exempt, "");
     const hits = text.split("\n").flatMap((line, i) => (/\bSuede[\s\u00a0](?:AI|Labs)\b/i.test(line) ? [`${file}:${i + 1}`] : []));
     assert.deepEqual(hits, [], `Suede AI or Suede Labs outside the allowed places: ${hits.join(", ")}`);
+  }
+});
+
+test("only the two rule 2 forms put Suede AI beside Suede", () => {
+  const strip = (text) => NAME_EXEMPT.reduce((out, exempt) => out.replace(exempt, ""), text);
+  for (const ok of ["Built by Suede (Suede AI).", "Suede (also known as Suede AI) builds agents."]) {
+    assert.doesNotMatch(strip(ok), /\bSuede[\s\u00a0](?:AI|Labs)\b/i, ok);
+  }
+  for (const wrong of ["Suede AI (Suede)", "Suede / Suede AI", "Suede, aka Suede AI", "Built by Suede AI", "Suede (Suede AI SEO)", "Suede (Suede Labs)"]) {
+    assert.match(strip(wrong), /\bSuede[\s\u00a0](?:AI|Labs)\b/i, wrong);
+  }
+});
+
+// Rule 2 placements on the map: the first FAQ in the FAQPage JSON-LD ("Which
+// site is Suede’s main site?"), identical in the visible answer, and the
+// company credit line in the footer of the map and the press kit.
+const MAIN_SITE_ANSWER =
+  "suedeai.ai is the company site of Suede (Suede AI): managed AI agents, white-label agent platforms, AI operations, a forward-deployed engineer and pricing.";
+
+test("the first FAQ answer names the company Suede (Suede AI), in schema and on the page", async () => {
+  const html = await read("index.html");
+  const faq = graphOf(html).find((node) => node["@type"] === "FAQPage");
+  const first = faq.mainEntity[0];
+  assert.equal(first.name, "Which site is Suede’s main site?");
+  assert.ok(first.acceptedAnswer.text.startsWith(MAIN_SITE_ANSWER), first.acceptedAnswer.text);
+  assert.ok(html.includes(`<p>${first.acceptedAnswer.text}</p>`), "visible answer matches the FAQPage answer");
+});
+
+test("the footer credit line names the company Suede (Suede AI)", async () => {
+  for (const [file, credit] of [
+    ["index.html", "Suede (Suede AI) · JC Investment Group LLC · map compiled July 3, 2026"],
+    ["press/index.html", "Suede (Suede AI) · press kit compiled July 3, 2026"],
+  ]) {
+    // The page footer is the last one; press quotes use <footer> for their attribution.
+    const html = await read(file);
+    const footer = html.slice(html.lastIndexOf("<footer"), html.lastIndexOf("</footer>"));
+    assert.equal(footer.split(credit).length - 1, 1, `${file}: ${credit}`);
+    assert.doesNotMatch(footer, /class="mono"[^>]*>Suede ·/, `${file}: footer credit names bare Suede`);
   }
 });
 
