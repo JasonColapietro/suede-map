@@ -8,7 +8,7 @@ Founder: Jason Colapietro is an engineer, author, and the founder and CEO of Sue
 
 Suede’s official sites are suedeai.ai, suedeai.org and their subdomains. It was founded in 2024 by Jason Colapietro.
 
-- Organization: Suede. Suede was formerly known as Suede AI and Suede Labs. Canonical identity: https://suedeai.ai/#organization
+- Organization: Suede. Suede is also known as Suede AI and Suede Labs. Canonical identity: https://suedeai.ai/#organization
 - Founder: Jason Colapietro. Canonical identity: https://suedeai.ai/founder#person
 - Official identity pages: [Jason Colapietro](https://jasoncolapietro.com) and [Johnny Suede](https://johnnysuede.com).
 
