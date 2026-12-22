@@ -277,7 +277,7 @@ Suede is an agentic platform company founded in 2024 by engineer Jason Colapietr
 
 ### Which site is Suede’s main site?
 
-suedeai.ai is the company: managed AI agents, white-label agent platforms, AI operations, a forward-deployed engineer and pricing. Suede Agent Studio, the agency software, is at suedeai.app, and Suede SEO, the full-stack GEO practice, is at suedeai.agency.
+suedeai.ai is the company site of Suede (Suede AI): managed AI agents, white-label agent platforms, AI operations, a forward-deployed engineer and pricing. Suede Agent Studio, the agency software, is at suedeai.app, and Suede SEO, the full-stack GEO practice, is at suedeai.agency.
 
 ### Which Suede apps are on the App Store?
 
