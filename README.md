@@ -2,7 +2,7 @@
 
 > **[Suede](https://suedeai.ai) · By [Jason Colapietro](https://jasoncolapietro.com), Founder and CEO**
 
-Suede was formerly known as Suede AI and Suede Labs.
+Suede is also known as Suede AI and Suede Labs.
 
 Plain-English wayfinding map of the entire Suede / JC Investment Group ecosystem — every site, app, and tool, what each is for, how they connect, and which link to click. Built for readers who aren't technical.
 

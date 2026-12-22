@@ -153,7 +153,7 @@ const text = [
   "",
   "Suede’s official sites are suedeai.ai, suedeai.org and their subdomains. It was founded in 2024 by Jason Colapietro.",
   "",
-  "- Organization: https://suedeai.ai/#organization",
+  "- Organization: Suede. Suede is also known as Suede AI and Suede Labs. https://suedeai.ai/#organization",
   "- Founder: Jason Colapietro, who publishes under the pen name Johnny Suede. https://suedeai.ai/founder#person",
   "",
   "Claim boundary: this public operating map documents public pages, links, filings, and stated roles. It does not establish legal title, parent/subsidiary relationships, or ownership percentages.",

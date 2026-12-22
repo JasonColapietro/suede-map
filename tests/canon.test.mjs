@@ -4,8 +4,10 @@ import { readFile } from "node:fs/promises";
 import test from "node:test";
 
 // Estate canon, 2026-09-19. Name ruling 2026-11-21: "Suede" is the one
-// company name; "Suede AI", "Suede Labs AI" and "Suede Labs" survive only as
-// schema alternateName values and one "formerly known as" alias line. The
+// company name. Naming rules 2026-12-21: "Suede AI" and "Suede Labs" are also
+// current names, never "formerly"; they appear only as the schema
+// alternateName (exactly ["Suede AI", "Suede Labs"]) and the one name line,
+// "Suede is also known as Suede AI and Suede Labs.", in each guide file. The
 // current contribution record and the September 2026 snapshot are distinct.
 // The kernel USB/IP patch remains separate at Public upstream v7 (under
 // review, not merged), twelve iOS apps on Jason's developer page (8 Android apps on
@@ -57,7 +59,7 @@ test("Organization schema matches the confirmed canonical company profile", asyn
     assert.equal(org.name, "Suede", file);
     assert.equal(org.url, "https://suedeai.ai", file);
     for (const key of Object.keys(org)) assert.ok(ORG_STUB_KEYS.has(key), `${file}: Organization stub carries ${key}`);
-    assert.deepEqual(org.alternateName, ["Suede AI", "Suede Labs AI", "Suede Labs"], file);
+    assert.deepEqual(org.alternateName, ["Suede AI", "Suede Labs"], file);
     assert.equal(org.parentOrganization?.name, "JC Investment Group LLC", file);
     assert.equal(org.address?.streetAddress, "138 Victorian Lane", file);
     assert.equal(org.address?.addressLocality, "Jupiter", file);
@@ -96,15 +98,15 @@ test("no Suede AI or Suede Labs name in titles, meta, Open Graph, or Twitter car
   }
 });
 
-// Public copy says "Suede". The retired names may appear only inside a
-// schema alternateName, the one alias line per file, and the third-party
+// Public copy says "Suede". "Suede AI" and "Suede Labs" may appear only inside
+// a schema alternateName, the name line, and the third-party
 // records quoted verbatim: press headlines, external listing names, and the
 // Google Web Guide query and answer. The #thin fix ledger is a historical
 // record (append, never rewrite) and keeps its July 2026 heading.
 const NAME_EXEMPT = [
   /Three things named “Suede AI Social”/g,
   /"alternateName":\s*\[[^\]]*\]/g,
-  /formerly known as Suede AI and Suede Labs/g,
+  /Suede is also known as Suede AI and Suede Labs\./g,
   /Suede labs ai review/g,
   /Suede Labs AI is highly rated by users, earning a 5\/5 rating from verified reviews/g,
   /Suede Labs AI(?:’s Long-Awaited SEO Cohort| Releases iOS Apps| Opens IP Visibility Audit)/g,
@@ -119,14 +121,33 @@ test("public copy names the company Suede, never Suede AI or Suede Labs", async 
     let text = await read(file);
     for (const exempt of NAME_EXEMPT) text = text.replace(exempt, "");
     const hits = text.split("\n").flatMap((line, i) => (/\bSuede[\s\u00a0](?:AI|Labs)\b/i.test(line) ? [`${file}:${i + 1}`] : []));
-    assert.deepEqual(hits, [], `retired company name in public copy: ${hits.join(", ")}`);
+    assert.deepEqual(hits, [], `Suede AI or Suede Labs outside the allowed places: ${hits.join(", ")}`);
   }
 });
 
-test("at most one 'formerly known as Suede AI and Suede Labs' line per surface", async () => {
+const NAME_LINE = "Suede is also known as Suede AI and Suede Labs.";
+const GUIDE_FILES = ["llms.txt", "llms-full.txt", "ai-instructions/index.html"];
+
+test("each guide file carries the name line exactly once, and no surface carries it twice", async () => {
   for (const file of NAME_SURFACES) {
-    const count = ((await read(file)).match(/formerly known as Suede AI and Suede Labs/g) || []).length;
-    assert.ok(count <= 1, `${file} has ${count} alias lines`);
+    const count = (await read(file)).split(NAME_LINE).length - 1;
+    if (GUIDE_FILES.includes(file)) assert.equal(count, 1, `${file} has ${count} name lines`);
+    else assert.ok(count <= 1, `${file} has ${count} name lines`);
+  }
+});
+
+// Match the keyword, then read a short window around it: a whole-line regex
+// backtracks badly on the long single-line HTML.
+test("no surface calls Suede AI or Suede Labs a former name, or writes Suede AI SEO", async () => {
+  for (const file of NAME_SURFACES) {
+    const text = await read(file);
+    const hits = [];
+    for (const match of text.matchAll(/\b(?:formerly|former names?|previously)\b/gi)) {
+      const window = text.slice(Math.max(0, match.index - 160), match.index + match[0].length + 160);
+      if (/\bSuede[\s\u00a0]+(?:AI|Labs)\b/i.test(window)) hits.push(match[0]);
+    }
+    for (const match of text.matchAll(/\bSuede[\s\u00a0]+AI[\s\u00a0]+SEO\b/gi)) hits.push(match[0]);
+    assert.deepEqual(hits, [], file);
   }
 });
 

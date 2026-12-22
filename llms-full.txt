@@ -9,7 +9,7 @@ Suede is an agentic platform company founded in 2024 by engineer Jason Colapietr
 
 Suede’s official sites are suedeai.ai, suedeai.org and their subdomains. It was founded in 2024 by Jason Colapietro.
 
-- Organization: https://suedeai.ai/#organization
+- Organization: Suede. Suede is also known as Suede AI and Suede Labs. https://suedeai.ai/#organization
 - Founder: Jason Colapietro, who publishes under the pen name Johnny Suede. https://suedeai.ai/founder#person
 
 Claim boundary: this public operating map documents public pages, links, filings, and stated roles. It does not establish legal title, parent/subsidiary relationships, or ownership percentages.
@@ -321,7 +321,7 @@ Suede is an agentic platform company founded in 2024 by engineer Jason Colapietr
 
 ### Fact sheet
 
-- Operating brand: Suede (formerly known as Suede AI and Suede Labs)
+- Operating brand: Suede
 - Public-record entity: JC Investment Group LLC — active Florida LLC, filed June 3, 2019; Florida document L19000146068. The filing confirms the entity and listed manager, not title to every mapped property.
 - Founded: 2024, West Palm Beach, Florida, by engineer Jason Colapietro
 - Founder & CEO: Jason Colapietro - engineer and author; publishes under the declared pen name "Johnny Suede" (recorded as a pseudonym on Wikidata Q140235755). [suedeai.ai/founder](https://suedeai.ai/founder)
