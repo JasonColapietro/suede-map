@@ -293,7 +293,7 @@ No, and it is the most common mix-up. suedeai.app is Suede Agent Studio, where y
 
 ### Which address is the canonical Suede API?
 
-api.suedeai.ai is the Suede API. It serves the same deployment that answered at api.suedeai.xyz, and agent clients point there now that the.xyz domain is retired.
+api.suedeai.ai is the canonical Suede API. Use that host for all agent and gateway requests.
 
 ### Are suede.social and social.suedeai.ai different sites?
 
