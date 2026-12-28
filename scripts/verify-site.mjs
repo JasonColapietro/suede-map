@@ -45,7 +45,7 @@ expectIncludes(
   "<title>Suede Universe Map: Every Suede Site, Product and App</title>",
   "target search title",
 );
-expectIncludes("index.html", '"dateModified": "2026-12-13"', "current schema modification date");
+expectIncludes("index.html", '"dateModified": "2026-12-28"', "current schema modification date");
 expectIncludes(
   "index.html",
   'jasoncolapietro.xyz</td><td class="quiet mono">→ <a href="https://suedeai.agency/field-notes"',
