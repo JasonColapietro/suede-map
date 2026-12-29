@@ -54,7 +54,7 @@ Jason Colapietro founded it and leads it: his engineering record, books and apps
 - [Research & investors](https://suedeai.org): **Use it when:** you want the research and the investor material. suedeai.org is Suede’s research and investor site.
 - [The directory](https://hub.suedeai.ai): **Use it when:** you want to browse everything Suede has shipped in one interactive map — every site, app, and endpoint.
 
-## Level 4 · The tools — what you can actually use: Nine shelves of Suede products, apps and tools
+## Level 4 · The tools — what you can actually use: Ten shelves of Suede products, apps and tools
 
 Grouped by what you’d want to do, not by how they’re built. The business tools come first. Music and creator software is a separate Suede product line, further down.
 
@@ -139,6 +139,7 @@ The twelve apps on Jason Colapietro’s Apple developer page. All linked straigh
 - [Voice Teleprompter for Videos](https://apps.apple.com/us/app/voice-teleprompter-for-videos/id6841256133): A teleprompter that follows your voice and keeps your script on screen while you record, on iPhone and iPad.
 - [Jupiter Social Magazine](https://apps.apple.com/us/app/jupiter-social-magazine/id6836628571): Things to do in Jupiter, Florida: waterfront happy hours, weekend events, beaches, parks and new restaurants in one app.
 - [Suede Strength on the web](https://strength.suedeai.app/): Review sleep, recovery and nutrition goals on your daily health dashboard.
+- [StoryBeam on the web](https://storybeamkids.com/): Personalized bedtime books for ages 1 to 8, with your child’s name in the story. Read three free books in the browser.
 
 ### Music & creator software: create and release
 
@@ -185,6 +186,14 @@ The guitar-world publications and communities Suede runs.
 - [Rack & Reel](https://musictech.info/): Guides to outboard recording gear, analog studio equipment and the plugins that model it, plus recording tutorials, studio tips and a glossary.
 - [IP Record Explorer](https://registry.suedeai.ai/explore): Look up a music registration on Base or Avalanche and check its creator address, file fingerprint and timestamp.
 - [Suede Cosmos](https://cosmos.suedeai.ai): A navigable galaxy of music — stars cluster by genre and brighten by relevance, click any to explore.
+
+### Local to Jupiter, Florida
+
+A town guide and two home-service crews.
+
+- [Jupiter Social](https://jupitersocialfl.com/): A local guide to Jupiter: restaurants, weekend events, beaches, parks, tides and weather.
+- [Suede Tileworks](https://jupitertile.xyz/): Shower, backsplash, floor and patio tile from Jupiter to Port St. Lucie. Ask for an estimate.
+- [Suede Paintworks](https://unikpaintingfl.com/): House painting and pressure washing from West Palm Beach to Port St. Lucie, in English and Spanish.
 
 ### Follow everywhere
 
@@ -248,6 +257,7 @@ These are **different spellings of the same names** listed in the public domain 
 - Release a song to streaming services: [distro.suedeai.ai](https://distro.suedeai.ai)
 - Check the cost of generating music, video or images with x402: [x402.suedeai.ai](https://x402.suedeai.ai/)
 - Check my sleep and recovery in a browser: [strength.suedeai.app](https://strength.suedeai.app/)
+- Read my child a bedtime story with their name in it: [storybeamkids.com](https://storybeamkids.com/)
 - Practice singing with live pitch feedback: [sing.suedeai.ai](https://sing.suedeai.ai/)
 - Make music with AI and keep the master: [studio.suedeai.ai](https://studio.suedeai.ai)
 - Try the Artist Coordination demo with fictional records: [ip.suedeai.ai](https://ip.suedeai.ai/)
@@ -268,6 +278,9 @@ These are **different spellings of the same names** listed in the public domain 
 - See how people and AI assistants should cite this map: [map.suedeai.ai/ai-instructions](https://map.suedeai.ai/ai-instructions/)
 - Learn how to run AI coding agents in production: [claude.suedeai.ai](https://claude.suedeai.ai)
 - See the public company and domain directory: [jcinvestmentgroup.ventures](https://jcinvestmentgroup.ventures)
+- Find something to do in Jupiter, Florida this weekend: [jupitersocialfl.com](https://jupitersocialfl.com/)
+- Get a shower or floor tiled near Jupiter, Florida: [jupitertile.xyz](https://jupitertile.xyz/)
+- Get my house painted or pressure washed near Jupiter, Florida: [unikpaintingfl.com](https://unikpaintingfl.com/)
 
 ## Suede sites and products, answered
 
