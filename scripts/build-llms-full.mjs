@@ -102,6 +102,10 @@ function mapText() {
   }
   lines.push("");
 
+  // Keep the retirement notice alongside the current destinations in the text directory.
+  const notice = html.match(/<p>(Suede retired [^<]+)<\/p>/);
+  if (notice) lines.push(inline(notice[1]), "");
+
   const faq = between(html, '<section class="sect" id="faq">', "</section>");
   lines.push(`## ${inline(faq.match(/<h2>([\s\S]*?)<\/h2>/)[1])}`, "");
   for (const q of faq.matchAll(/<h3>([\s\S]*?)<\/h3><\/summary>\s*<p>([\s\S]*?)<\/p>/g)) {

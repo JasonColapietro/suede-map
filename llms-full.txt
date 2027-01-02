@@ -117,6 +117,8 @@ Five books on Amazon in hardcover, paperback, and Kindle, led by his two enginee
 - [The Screenshot](https://suedeai.ai/seo/book): A free book, in full on the web, on why AI recommends your competitors and how to fix it.
 - [The newsletter](https://jasoncolapietro.substack.com): Jason’s essays, delivered by email.
 - [The blog](https://suedeai.ai/blog): Suede’s own writing: original research such as the AI Crawler Access Index, engineering essays, and guides.
+- [Jason’s open-source projects](https://jasoncolapietro.github.io/): Find Suede Creator Skills and the public source edition of The Screenshot on GitHub Pages.
+- [Stake Your Claim notes](https://suede-ai.github.io/notes/): Jason’s companion articles show local businesses how to document their work for AI search.
 - [Claude Code Field Notes](https://claude.suedeai.ai): Six lessons from running AI coding agents in production across 20+ live software surfaces, written up by Jason.
 - [AI Suede Podcast](https://podcast.suedeai.ai/): Jason’s podcast feed: conversations and clips on creator ownership, music rights, AI media, and shipping as a solo founder.
 - [The code](https://github.com/Suede-AI): Suede’s public source code and docs. Includes brand assets, developer docs, 21 free creator skills, and the SUEDE token repo.
@@ -272,6 +274,8 @@ These are **different spellings of the same names** listed in the public domain 
 - See everything Suede has shipped, in one place: [hub.suedeai.ai](https://hub.suedeai.ai)
 - Read the docs, guides, and how-tos for any Suede product: [hub.suedeai.ai/knowledge-base](https://hub.suedeai.ai/knowledge-base.html)
 - Read Suede’s research, or show it to an investor: [suedeai.org](https://suedeai.org)
+- Browse Jason’s open-source projects: [jasoncolapietro.github.io](https://jasoncolapietro.github.io/)
+- Read the companion notes for Stake Your Claim: [suede-ai.github.io/notes](https://suede-ai.github.io/notes/)
 - Listen to Jason’s podcast: [podcast.suedeai.ai](https://podcast.suedeai.ai/)
 - Read the press release on The Manifest’s Florida AI deployment list: [press.suedeai.ai](https://press.suedeai.ai/)
 - Get the press kit: boilerplate, fact sheet, founder bio and brand assets: [map.suedeai.ai/press](https://map.suedeai.ai/press/)
@@ -281,6 +285,8 @@ These are **different spellings of the same names** listed in the public domain 
 - Find something to do in Jupiter, Florida this weekend: [jupitersocialfl.com](https://jupitersocialfl.com/)
 - Get a shower or floor tiled near Jupiter, Florida: [jupitertile.xyz](https://jupitertile.xyz/)
 - Get my house painted or pressure washed near Jupiter, Florida: [unikpaintingfl.com](https://unikpaintingfl.com/)
+
+Suede retired its gear marketplace, suedeMarket, and Suede NFT Studio. We checked the music tools directory and public IP records on December 13, 2026.
 
 ## Suede sites and products, answered
 
