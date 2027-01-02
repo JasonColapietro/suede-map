@@ -119,7 +119,7 @@ Five books on Amazon in hardcover, paperback, and Kindle, led by his two enginee
 - [The blog](https://suedeai.ai/blog): Suede’s own writing: original research such as the AI Crawler Access Index, engineering essays, and guides.
 - [Claude Code Field Notes](https://claude.suedeai.ai): Six lessons from running AI coding agents in production across 20+ live software surfaces, written up by Jason.
 - [AI Suede Podcast](https://podcast.suedeai.ai/): Jason’s podcast feed: conversations and clips on creator ownership, music rights, AI media, and shipping as a solo founder.
-- [The code](https://github.com/Suede-AI): Suede’s public source code and docs. Includes brand assets, developer docs, 21 free creator skills, and the SUEDE token repo.
+- [The code](https://github.com/Suede-AI): Suede’s public source code and docs. Includes brand assets, developer docs, 92 free agent skills, and the SUEDE token repo.
 - [Social accounts](https://x.com/AISUEDE): Company account and Jason’s personal account on X — also listed on the Follow Everywhere shelf below.
 
 ### On your phone — 12 iOS apps
